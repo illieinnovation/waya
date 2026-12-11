@@ -1,0 +1,2418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta http-equiv="Content-Security-Policy"
+      content="default-src * 'self' 'unsafe-inline' 'unsafe-eval' data: blob: gap: file:;
+               img-src * 'self' data: blob: https:;
+               style-src * 'self' 'unsafe-inline';
+               font-src * 'self' data:;
+               script-src * 'self' 'unsafe-inline' 'unsafe-eval';
+               connect-src * 'self' https: wss:;">
+
+<title>Wayase Online Shop | Buy Phones, Fashion, Home & More in Uganda</title>
+<meta name="description" content="Wayase Online Shop — buy quality phones, computers, fashion, kitchenware, home appliances and more in Uganda. Fast WhatsApp ordering, delivery across Uganda and neighbouring countries. Website & mobile app developed by Illie, founder of illie7hills U.S.A — Bio and Tech Engineering Incorporated.">
+<meta name="keywords" content="Wayase Online Shop, buy online Uganda, phones Uganda, laptops Uganda, fashion Uganda, kitchenware Uganda, online shopping Uganda, WhatsApp shopping, illie7hills, Illie founder, Bio and Tech Engineering Incorporated, software engineering, television broadcast engineering, mobile app development, medical health bio technology, satellite engineering, advanced communication systems">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Illie — Founder of illie7hills U.S.A (Bio and Tech Engineering Incorporated)">
+<meta name="theme-color" content="#111111">
+<link rel="canonical" href="https://wayaseonlineshop.com/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wayase Online Shop">
+<meta property="og:title" content="Wayase Online Shop | Buy Phones, Fashion, Home & More in Uganda">
+<meta property="og:description" content="Quality products, WhatsApp ordering, delivery across Uganda. Website & mobile app developed by Illie — illie7hills U.S.A (Bio and Tech Engineering Incorporated).">
+<meta property="og:url" content="https://wayaseonlineshop.com/">
+<meta property="og:image" content="https://wayaseonlineshop.com/og-image.jpg">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Wayase Online Shop">
+<meta name="twitter:description" content="Quality products, WhatsApp ordering, delivery across Uganda. Developed by illie7hills U.S.A.">
+<meta name="twitter:image" content="https://wayaseonlineshop.com/og-image.jpg">
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4"></script>
+<script src="https://cdn.jsdelivr.net/npm/heic2any@0.0.4/dist/heic2any.min.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Store",
+  "name": "Wayase Online Shop",
+  "url": "https://wayaseonlineshop.com/",
+  "logo": "https://wayaseonlineshop.com/og-image.jpg",
+  "description": "Online shop in Uganda selling phones, computers, fashion, kitchenware and home appliances with WhatsApp ordering.",
+  "telephone": "+256743220862",
+  "email": "wayaseshop@gmail.com",
+  "address": { "@type": "PostalAddress", "addressCountry": "UG" },
+  "founder": {
+    "@type": "Person",
+    "name": "Illie",
+    "jobTitle": "Founder of illie7hills U.S.A",
+    "email": "illie@technologist.com",
+    "telephone": "+256751331114",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "illie7hills U.S.A — Bio and Tech Engineering Incorporated",
+      "description": "Software Engineering, Television Broadcast and Engineering, Mobile App Development, Medical Health Bio Technology Development, Satellite Engineering and Advanced Communication Systems.",
+      "email": "illie@technologist.com",
+      "telephone": "+256751331114"
+    }
+  },
+  "sameAs": [
+    "https://play.google.com/store/apps/details?id=com.wayaseonlineshop.illie"
+  ]
+}
+</script>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:Arial,Helvetica,sans-serif;background:#f5f5f5;color:#111;overflow-x:hidden;padding-bottom:78px;transition:background .3s,color .3s;}
+
+:root{
+  --orange1:#ffb000;--orange2:#f07800;--orange3:#d95300;
+  --black1:#333;--black2:#111;--black3:#000;
+  --white:#fff;--light:#f5f5f5;--border:#e4e4e4;--text:#111;--muted:#777;
+  --card-bg:#fff;--card-border:#e4e4e4;
+  --shadow:0 8px 30px rgba(0,0,0,.10);--radius:16px;
+}
+body.dark{
+  --white:#1c1c1c;--light:#121212;--border:#2e2e2e;--text:#f2f2f2;--muted:#a0a0a0;
+  --card-bg:#1e1e1e;--card-border:#333;
+  --black1:#e0e0e0;--black2:#0a0a0a;--black3:#000;
+  background:#0d0d0d;color:#f2f2f2;
+}
+body.dark .product-card,body.dark .rail-card,body.dark .category-card,
+body.dark .loading,body.dark .modal,body.dark .admin-panel,
+body.dark .admin-content,body.dark .social-admin,body.dark .stat,
+body.dark .admin-table-wrap,body.dark .promo-popup,body.dark .shop-bar,
+body.dark .cat-drawer,body.dark .admin-nav{background:var(--card-bg);color:var(--text);border-color:var(--card-border);}
+body.dark .form-input,body.dark textarea,body.dark .form-select,
+body.dark .search-wrap input{background:#2a2a2a;color:#f2f2f2;border-color:#444;}
+body.dark .admin-table th{background:#262626;}
+body.dark .admin-table th,body.dark .admin-table td{border-color:#333;}
+body.dark .admin-nav{background:#1a1a1a;border-color:#333;}
+body.dark .admin-nav button{background:#2a2a2a;color:#ddd;}
+body.dark .filter-btn{background:#222;color:#eee;border-color:#444;}
+body.dark .close{background:#333;color:#fff;}
+body.dark .qty-btn{background:#333;color:#fff;}
+body.dark .auth-tab{background:#1e1e1e;color:#eee;}
+body.dark .section-title p,body.dark .product-brand,body.dark .review-count{color:#aaa;}
+body.dark .detail-description,body.dark .review-comment,body.dark .auth-note{color:#bbb;}
+body.dark .cat-row:hover{background:#2a2a2a;}
+body.dark .cat-row .cr-icon{background:#2a2a2a;color:#ffb000;}
+body.dark .cat-drawer-head{background:linear-gradient(180deg,#222,#000);}
+body.dark .shop-bar-item{color:#ccc;}
+body.dark .shop-bar-item.active,body.dark .shop-bar-item:hover{color:var(--orange1);}
+body.dark .stats .stat{background:#1e1e1e;}
+body.dark .quick-chip span{color:#eee;}
+body.dark footer.site-footer{background:linear-gradient(180deg,#0a0a0a,#000);}
+
+button,input,textarea,select{font-family:inherit;}
+button{cursor:pointer;}
+img{max-width:100%;}
+a{text-decoration:none;color:inherit;}
+
+.fa-offline i[class*="fa-"]::before{content:"•";}
+.fa-offline .fa-cart-shopping::before{content:"🛒"}
+.fa-offline .fa-user::before{content:"👤"}
+.fa-offline .fa-bell::before{content:"🔔"}
+.fa-offline .fa-search::before{content:"🔍"}
+.fa-offline .fa-whatsapp::before{content:"💬"}
+.fa-offline .fa-facebook::before{content:"📘"}
+.fa-offline .fa-youtube::before{content:"▶"}
+.fa-offline .fa-tiktok::before{content:"♪"}
+.fa-offline .fa-x-twitter::before{content:"𝕏"}
+.fa-offline .fa-instagram::before{content:"📷"}
+.fa-offline .fa-mobile-screen-button::before{content:"📱"}
+.fa-offline .fa-house::before{content:"🏠"}
+.fa-offline .fa-shirt::before{content:"👕"}
+.fa-offline .fa-tags::before{content:"🏷"}
+.fa-offline .fa-laptop::before{content:"💻"}
+.fa-offline .fa-kitchen-set::before{content:"🍳"}
+.fa-offline .fa-couch::before{content:"🛋"}
+.fa-offline .fa-bed::before{content:"🛏"}
+.fa-offline .fa-blender::before{content:"🥤"}
+.fa-offline .fa-chair::before{content:"🪑"}
+.fa-offline .fa-shoe-prints::before{content:"👟"}
+.fa-offline .fa-box-open::before{content:"📦"}
+.fa-offline .fa-star::before{content:"★"}
+.fa-offline .fa-trash::before{content:"🗑"}
+.fa-offline .fa-pen::before{content:"✏"}
+.fa-offline .fa-plus::before{content:"+"}
+.fa-offline .fa-refresh::before{content:"↻"}
+.fa-offline .fa-save::before{content:"💾"}
+.fa-offline .fa-lock::before{content:"🔒"}
+.fa-offline .fa-shield-halved::before{content:"🛡"}
+.fa-offline .fa-gauge::before{content:"📊"}
+.fa-offline .fa-gauge-high::before{content:"📊"}
+.fa-offline .fa-chart-line::before{content:"📈"}
+.fa-offline .fa-box::before{content:"📦"}
+.fa-offline .fa-layer-group::before{content:"📚"}
+.fa-offline .fa-share-nodes::before{content:"🔗"}
+.fa-offline .fa-right-from-bracket::before{content:"⏏"}
+.fa-offline .fa-circle-check::before{content:"✔"}
+.fa-offline .fa-chevron-left::before{content:"‹"}
+.fa-offline .fa-chevron-right::before{content:"›"}
+.fa-offline .fa-fire::before{content:"🔥"}
+.fa-offline .fa-bolt::before{content:"⚡"}
+.fa-offline .fa-headset::before{content:"🎧"}
+.fa-offline .fa-download::before{content:"⬇"}
+.fa-offline .fa-arrow-right::before{content:"→"}
+.fa-offline .fa-bars::before{content:"☰"}
+.fa-offline .fa-xmark::before{content:"✕"}
+.fa-offline .fa-moon::before{content:"🌙"}
+.fa-offline .fa-sun::before{content:"☀"}
+.fa-offline .fa-arrow-up::before{content:"↑"}
+.fa-offline .fa-venus::before{content:"♀"}
+.fa-offline .fa-crown::before{content:"👑"}
+.fa-offline .fa-truck-fast::before{content:"🚚"}
+.fa-offline .fa-microchip::before{content:"🔌"}
+
+.top-header{background:linear-gradient(180deg,var(--black1),var(--black3));color:#fff;position:sticky;top:0;z-index:900;box-shadow:0 4px 20px rgba(0,0,0,.25);}
+.header-main{max-width:1400px;margin:auto;padding:11px 16px;display:flex;align-items:center;gap:12px;}
+.play-badge{display:inline-flex;align-items:center;flex-shrink:0;height:38px;}
+.play-badge svg{height:38px;width:auto;display:block;}
+.logo{min-width:max-content;font-size:19px;font-weight:900;letter-spacing:.5px;}
+.logo span{color:#ff9900;}
+.search-wrap{flex:1;position:relative;min-width:120px;}
+.search-wrap input{width:100%;height:43px;border:0;outline:0;border-radius:25px;padding:0 48px 0 18px;font-size:14px;}
+.search-btn{position:absolute;right:4px;top:4px;width:35px;height:35px;border:0;border-radius:50%;color:#fff;background:linear-gradient(180deg,var(--orange1),var(--orange3));}
+.header-actions{display:flex;gap:8px;}
+.header-icon{width:43px;height:43px;border:0;border-radius:50%;color:#fff;background:linear-gradient(180deg,var(--black1),var(--black3));border:1px solid rgba(255,255,255,.18);position:relative;}
+.header-icon:hover{background:linear-gradient(180deg,var(--orange1),var(--orange3));}
+.badge{position:absolute;top:-3px;right:-3px;min-width:18px;height:18px;padding:0 5px;border-radius:20px;background:#ff4d00;color:#fff;font-size:10px;display:flex;align-items:center;justify-content:center;font-weight:bold;}
+
+.hero{max-width:1400px;margin:15px auto 0;padding:0 15px;}
+.slider{position:relative;height:310px;overflow:hidden;border-radius:22px;box-shadow:var(--shadow);}
+.slides{display:flex;width:400%;height:100%;transition:transform .6s ease;}
+.slide{width:25%;height:100%;position:relative;overflow:hidden;display:flex;align-items:center;padding:35px 7%;color:#fff;}
+.slide.orange{background:linear-gradient(135deg,var(--orange1),var(--orange3));}
+.slide.black{background:linear-gradient(135deg,var(--black1),var(--black3));}
+.slide-content{max-width:560px;position:relative;z-index:2;}
+.slide h1{font-size:40px;margin-bottom:12px;line-height:1.05;}
+.slide p{font-size:17px;opacity:.94;line-height:1.5;margin-bottom:20px;}
+.slide-btn{border:0;padding:13px 22px;border-radius:25px;background:#fff;color:#111;font-weight:bold;}
+.slide-art{position:absolute;right:7%;font-size:150px;opacity:.17;}
+.slider-control{position:absolute;top:50%;transform:translateY(-50%);z-index:5;width:42px;height:42px;border:0;border-radius:50%;color:#fff;background:rgba(0,0,0,.35);}
+.slider-prev{left:12px;}.slider-next{right:12px;}
+.dots{position:absolute;bottom:15px;left:0;right:0;display:flex;justify-content:center;gap:7px;z-index:5;}
+.dot{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.5);border:0;}
+.dot.active{background:#fff;transform:scale(1.3);}
+
+.section{max-width:1400px;margin:25px auto;padding:0 15px;}
+.section-title{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;flex-wrap:wrap;gap:8px;}
+.section-title h2{font-size:23px;}
+.section-title p{color:var(--muted);font-size:13px;}
+
+.rail-wrap{position:relative;overflow:hidden;}
+.rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 4px 14px;scrollbar-width:thin;scroll-behavior:smooth;}
+.rail::-webkit-scrollbar{height:6px;}
+.rail::-webkit-scrollbar-thumb{background:#ccc;border-radius:6px;}
+.rail-card{flex:0 0 210px;scroll-snap-align:start;background:var(--card-bg);border:1px solid var(--card-border);border-radius:15px;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,.06);cursor:pointer;transition:.2s;}
+.rail-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+.rail-img{height:150px;background:#f2f2f2;position:relative;overflow:hidden;}
+.rail-img img{width:100%;height:100%;object-fit:cover;}
+.rail-tag{position:absolute;top:8px;left:8px;padding:4px 8px;border-radius:20px;font-size:10px;font-weight:bold;color:#fff;background:linear-gradient(180deg,var(--orange1),var(--orange3));}
+.rail-tag.hot{background:linear-gradient(180deg,#ff4d4d,#c40000);}
+.rail-tag.women{background:linear-gradient(180deg,#ff5fa2,#d6006e);}
+.rail-tag.bought{background:linear-gradient(180deg,#4dabff,#0066cc);}
+.rail-tag.tech{background:linear-gradient(180deg,#00c8b0,#007a6a);}
+.rail-body{padding:10px;}
+.rail-brand{font-size:10px;color:#999;text-transform:uppercase;}
+.rail-name{font-size:13px;font-weight:bold;min-height:34px;line-height:1.25;margin:3px 0 6px;}
+.rail-price{font-size:16px;font-weight:900;}
+.rail-old{font-size:11px;color:#999;text-decoration:line-through;margin-left:5px;}
+.rail-off{display:inline-block;margin-top:4px;background:#eaffea;color:#158515;padding:3px 6px;border-radius:5px;font-size:10px;font-weight:bold;}
+
+.women-window{background:linear-gradient(135deg,#ffe4ef,#ffd1e4);border:1px solid #ffb8d4;border-radius:22px;padding:20px 14px;margin:25px auto;max-width:1400px;}
+body.dark .women-window{background:linear-gradient(135deg,#3a1a26,#2a1220);border-color:#5a2440;}
+.women-window .section-title h2{color:#d6006e;}
+body.dark .women-window .section-title h2{color:#ff8fc4;}
+.women-window .rail-card{border-color:#ffb8d4;}
+
+.tech-window{background:linear-gradient(135deg,#e0f7f4,#c8efe8);border:1px solid #8dd8c8;border-radius:22px;padding:20px 14px;margin:25px auto;max-width:1400px;}
+body.dark .tech-window{background:linear-gradient(135deg,#0f2a26,#0a1f1c);border-color:#1e5a4e;}
+.tech-window .section-title h2{color:#007a6a;}
+body.dark .tech-window .section-title h2{color:#4dd0b8;}
+.tech-window .rail-card{border-color:#8dd8c8;}
+
+.category-grid{display:grid;grid-template-columns:repeat(8,1fr);gap:12px;}
+.category-card{background:var(--card-bg);border:1px solid var(--card-border);border-radius:15px;padding:17px 8px;text-align:center;box-shadow:0 3px 14px rgba(0,0,0,.05);transition:.2s;}
+.category-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+.category-icon{width:52px;height:52px;margin:auto auto 9px;border-radius:50%;color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px;background:linear-gradient(180deg,var(--orange1),var(--orange3));}
+.category-name{font-weight:bold;font-size:12px;}
+
+.filter-row{display:flex;gap:8px;overflow-x:auto;padding-bottom:5px;}
+.filter-btn{white-space:nowrap;padding:9px 16px;border-radius:25px;border:1px solid #ddd;background:#fff;font-size:12px;}
+.filter-btn.active{color:#fff;border-color:transparent;background:linear-gradient(180deg,var(--orange1),var(--orange3));}
+
+.products-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
+.product-card{background:var(--card-bg);border:1px solid var(--card-border);border-radius:17px;overflow:hidden;box-shadow:0 5px 18px rgba(0,0,0,.06);transition:.25s;position:relative;}
+.product-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.product-image-wrap{height:230px;background:#f2f2f2;position:relative;overflow:hidden;}
+.product-image{width:100%;height:100%;object-fit:cover;transition:.3s;}
+.product-card:hover .product-image{transform:scale(1.04);}
+.product-badge{position:absolute;top:10px;left:10px;padding:6px 9px;background:linear-gradient(180deg,var(--orange1),var(--orange3));color:#fff;font-size:11px;font-weight:bold;border-radius:20px;}
+.product-body{padding:14px;}
+.product-brand{color:#888;font-size:11px;text-transform:uppercase;margin-bottom:5px;}
+.product-name{font-size:15px;font-weight:bold;min-height:38px;line-height:1.25;}
+.price-row{margin-top:8px;display:flex;align-items:center;flex-wrap:wrap;gap:8px;}
+.current-price{font-size:19px;font-weight:900;}
+.original-price{font-size:12px;color:#888;text-decoration:line-through;}
+.discount{background:#eaffea;color:#158515;padding:4px 6px;border-radius:5px;font-size:11px;font-weight:bold;}
+.saving{font-size:11px;color:#d45100;font-weight:bold;margin-top:5px;}
+.stars{margin-top:8px;display:flex;align-items:center;gap:2px;}
+.star{color:#bbb;font-size:17px;border:0;background:transparent;padding:0;}
+.star.selected,.star.active{color:#ff9d00;}
+.review-count{color:#777;font-size:11px;margin-left:5px;}
+.product-actions{margin-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:7px;}
+.btn{border:0;border-radius:9px;padding:10px 7px;font-size:11px;font-weight:bold;}
+.btn-orange{color:#fff;background:linear-gradient(180deg,var(--orange1),var(--orange3));}
+.btn-black{color:#fff;background:linear-gradient(180deg,var(--black1),var(--black3));}
+.btn-outline{background:#fff;border:1px solid #ddd;}
+.share-row{display:flex;gap:5px;margin-top:9px;}
+.share-btn{flex:1;height:31px;border:0;border-radius:7px;color:#fff;font-size:13px;background:linear-gradient(180deg,var(--black1),var(--black3));}
+
+/* INLINE PROMO INSIDE GRID */
+.grid-promo{grid-column:1/-1;background:linear-gradient(135deg,#fff8e1,#ffe9b8);border:1px solid #ffd67a;border-radius:16px;padding:16px 18px;display:flex;align-items:center;gap:14px;box-shadow:0 4px 16px rgba(240,120,0,.12);}
+body.dark .grid-promo{background:linear-gradient(135deg,#3a2f10,#2a2208);border-color:#8a6a20;}
+.grid-promo i{font-size:26px;color:#d95300;flex-shrink:0;}
+body.dark .grid-promo i{color:#ffb74d;}
+.grid-promo div{flex:1;}
+.grid-promo strong{display:block;font-size:13px;color:#d95300;margin-bottom:3px;}
+body.dark .grid-promo strong{color:#ffb74d;}
+.grid-promo p{font-size:11px;color:#6a4a10;line-height:1.4;}
+body.dark .grid-promo p{color:#e0c090;}
+
+.stock-banner{background:linear-gradient(135deg,#e8f5e9,#c8e6c9);border:1px solid #a5d6a7;border-radius:16px;padding:16px 18px;margin:0 0 18px;display:flex;align-items:center;gap:12px;}
+body.dark .stock-banner{background:linear-gradient(135deg,#1a3a22,#0f2a18);border-color:#2e7d32;}
+.stock-banner i{font-size:26px;color:#2e7d32;}
+.stock-banner p{font-size:13px;font-weight:bold;color:#1b5e20;}
+body.dark .stock-banner p{color:#81c784;}
+
+.marketing-banner{background:linear-gradient(135deg,#fff3e0,#ffe0b2);border:1px solid #ffcc80;border-radius:18px;padding:22px 20px;margin:25px auto;max-width:1400px;text-align:center;box-shadow:0 6px 22px rgba(240,120,0,.15);}
+body.dark .marketing-banner{background:linear-gradient(135deg,#3a2a10,#2a1e08);border-color:#8a5a1a;}
+.marketing-banner h3{color:#d95300;font-size:20px;margin-bottom:8px;}
+body.dark .marketing-banner h3{color:#ffb74d;}
+.marketing-banner p{font-size:14px;color:#5a3a10;margin-bottom:14px;line-height:1.5;}
+body.dark .marketing-banner p{color:#e0c090;}
+.marketing-banner .btn{max-width:340px;margin:auto;display:block;padding:12px 18px;font-size:13px;}
+
+.loading{padding:50px;text-align:center;background:var(--card-bg);border-radius:15px;color:#777;}
+.live-status{font-size:11px;padding:6px 10px;border-radius:20px;background:#eaf9ed;color:#18752b;}
+.live-status.empty{background:#fff4df;color:#9a5b00;}
+
+.social-section{margin-top:35px;padding:30px 15px;background:linear-gradient(180deg,var(--black1),var(--black3));color:#fff;}
+.social-inner{max-width:900px;margin:auto;text-align:center;}
+.social-inner h2{font-size:22px;margin-bottom:8px;}
+.social-inner p{color:#ccc;font-size:12px;margin-bottom:12px;}
+.social-grid{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:16px;}
+.social-link{min-width:80px;padding:10px 12px;border-radius:11px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.15);color:#fff;display:flex;flex-direction:column;align-items:center;gap:5px;transition:.2s;}
+.social-link i{font-size:18px;}
+.social-link span{font-size:10px;font-weight:bold;}
+.social-link:hover{background:linear-gradient(180deg,var(--orange1),var(--orange3));transform:translateY(-3px);}
+
+footer.site-footer{background:linear-gradient(180deg,var(--black2),var(--black3));color:#fff;text-align:center;padding:30px 15px;}
+.footer-title{font-size:13px;font-weight:bold;margin-bottom:7px;}
+.footer-contact{font-size:12px;margin-bottom:7px;}
+.footer-services{font-size:11px;color:#bbb;margin-bottom:13px;}
+.footer-copy{font-size:11px;color:#888;}
+
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:1500;display:none;align-items:center;justify-content:center;padding:15px;}
+.overlay.show{display:flex;}
+.modal{width:min(650px,100%);max-height:92vh;overflow-y:auto;background:#fff;border-radius:20px;box-shadow:0 20px 60px rgba(0,0,0,.3);}
+.modal.large{width:min(1050px,100%);}
+.modal-header{padding:17px 20px;border-bottom:1px solid #eee;display:flex;align-items:center;justify-content:space-between;}
+.modal-header h3{font-size:18px;}
+.close{width:34px;height:34px;border:0;border-radius:50%;background:#eee;}
+.modal-body{padding:20px;}
+
+.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px;}
+.detail-image{width:100%;height:390px;object-fit:cover;border-radius:15px;background:#eee;}
+.detail-name{font-size:28px;margin-bottom:8px;}
+.detail-description{margin-top:15px;color:#555;line-height:1.6;font-size:13px;}
+.detail-actions{margin-top:20px;display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+
+.review-box{margin-top:20px;padding-top:18px;border-top:1px solid #eee;}
+.review-stars{display:flex;gap:3px;margin:8px 0;}
+.review-star{font-size:28px;border:0;background:transparent;color:#bbb;}
+.review-star.selected{color:#ff9d00;}
+textarea,.form-input,.form-select{width:100%;padding:12px;border:1px solid #ddd;border-radius:9px;outline:none;margin-bottom:10px;}
+textarea{min-height:100px;resize:vertical;}
+.review-item{padding:12px 0;border-bottom:1px solid #eee;}
+.review-item-head{display:flex;justify-content:space-between;margin-bottom:5px;}
+.review-user{font-weight:bold;font-size:13px;}
+.review-date{font-size:10px;color:#888;}
+.review-comment{font-size:12px;color:#555;line-height:1.5;}
+
+.cart-item{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid #eee;}
+.cart-item img{width:65px;height:65px;object-fit:cover;border-radius:9px;}
+.cart-info{flex:1;}
+.cart-name{font-weight:bold;font-size:13px;}
+.cart-price{font-size:12px;margin-top:4px;}
+.qty-row{display:flex;align-items:center;gap:7px;margin-top:7px;}
+.qty-btn{width:25px;height:25px;border:0;border-radius:5px;background:#eee;}
+.cart-total{display:flex;justify-content:space-between;font-size:18px;font-weight:bold;padding:18px 0;}
+
+.auth-tabs{display:flex;margin-bottom:20px;border-bottom:1px solid #eee;}
+.auth-tab{flex:1;padding:12px;border:0;background:#fff;border-bottom:3px solid transparent;}
+.auth-tab.active{border-color:#f07800;font-weight:bold;}
+.auth-note{font-size:12px;color:#777;margin-bottom:12px;}
+
+.admin-panel{width:min(1200px,100%);max-height:94vh;overflow:auto;background:#f5f5f5;border-radius:20px;}
+.admin-header{color:#fff;padding:17px 20px;background:linear-gradient(180deg,var(--black1),var(--black3));display:flex;align-items:center;justify-content:space-between;}
+.admin-header h2{font-size:19px;}
+.admin-nav{display:flex;gap:7px;overflow-x:auto;padding:12px;background:#fff;border-bottom:1px solid #ddd;}
+.admin-nav button{white-space:nowrap;padding:10px 13px;border:0;border-radius:8px;background:#eee;font-size:12px;}
+.admin-nav button.active{color:#fff;background:linear-gradient(180deg,var(--orange1),var(--orange3));}
+.admin-content{padding:18px;}
+.admin-tab{display:none;}
+.admin-tab.active{display:block;}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:20px;}
+.stat{background:#fff;padding:18px;border-radius:13px;border:1px solid #eee;}
+.stat i{font-size:22px;margin-bottom:9px;}
+.stat strong{display:block;font-size:23px;}
+.stat span{color:#777;font-size:11px;}
+.admin-toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:15px;}
+.admin-table-wrap{overflow-x:auto;background:#fff;border-radius:13px;}
+.admin-table{width:100%;border-collapse:collapse;min-width:700px;}
+.admin-table th,.admin-table td{padding:11px;border-bottom:1px solid #eee;text-align:left;font-size:11px;}
+.admin-table th{background:#fafafa;}
+.admin-product-img{width:48px;height:48px;object-fit:cover;border-radius:7px;}
+.action-btn{padding:7px 9px;border:0;border-radius:6px;margin:2px;color:#fff;font-size:10px;}
+.edit-btn{background:#333;}
+.delete-btn{background:#d60000;}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.form-group{margin-bottom:5px;}
+.form-group.full{grid-column:1/-1;}
+.form-label{display:block;font-size:11px;font-weight:bold;margin-bottom:5px;}
+.checkbox-row{display:flex;align-items:center;gap:8px;font-size:12px;margin:10px 0;}
+.image-preview{width:130px;height:130px;object-fit:cover;border-radius:10px;display:none;margin:8px 0;}
+.social-admin{background:#fff;border-radius:13px;padding:17px;}
+.social-admin-row{display:grid;grid-template-columns:40px 1fr;gap:10px;align-items:center;margin-bottom:10px;}
+.social-admin-row i{text-align:center;font-size:20px;}
+
+.promo-popup{width:min(400px,100%);background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.35);}
+.promo-image{width:100%;height:220px;object-fit:cover;}
+.promo-content{padding:17px;}
+.promo-content h3{margin-bottom:7px;}
+.promo-content p{color:#666;font-size:12px;margin-bottom:12px;}
+
+.toast{position:fixed;bottom:96px;left:50%;transform:translate(-50%,120px);background:linear-gradient(180deg,var(--black1),var(--black3));color:#fff;padding:12px 18px;border-radius:25px;font-size:12px;z-index:5000;transition:.3s;box-shadow:0 8px 30px rgba(0,0,0,.3);}
+.toast.show{transform:translate(-50%,0);}
+
+.drawer-overlay{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:1600;opacity:0;pointer-events:none;transition:opacity .25s;}
+.drawer-overlay.show{opacity:1;pointer-events:auto;}
+.cat-drawer{position:fixed;top:0;left:0;bottom:0;width:min(360px,88vw);background:#fff;z-index:1601;transform:translateX(-100%);transition:transform .3s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;box-shadow:8px 0 40px rgba(0,0,0,.25);}
+.cat-drawer.show{transform:translateX(0);}
+.cat-drawer-head{background:linear-gradient(180deg,var(--black1),var(--black3));color:#fff;padding:16px 18px;display:flex;align-items:center;justify-content:space-between;}
+.cat-drawer-head h3{font-size:16px;display:flex;align-items:center;gap:8px;}
+.cat-drawer-head .close{background:rgba(255,255,255,.15);color:#fff;}
+.cat-drawer-body{flex:1;overflow-y:auto;padding:14px;}
+.quick-title{font-size:11px;font-weight:bold;color:#999;text-transform:uppercase;margin:4px 0 8px;}
+.quick-row{display:flex;gap:10px;overflow-x:auto;padding-bottom:12px;margin-bottom:8px;border-bottom:1px solid #eee;}
+.quick-chip{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;gap:6px;width:70px;background:transparent;border:0;}
+.quick-chip .qc-icon{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:20px;background:linear-gradient(180deg,var(--orange1),var(--orange3));}
+.quick-chip span{font-size:10px;font-weight:bold;text-align:center;line-height:1.15;color:#333;}
+.all-cat-title{font-size:11px;font-weight:bold;color:#999;text-transform:uppercase;margin:10px 0 8px;}
+.cat-row{display:flex;align-items:center;gap:12px;padding:12px 8px;border-radius:10px;transition:.15s;cursor:pointer;}
+.cat-row:hover{background:#fff6e8;}
+.cat-row .cr-icon{width:38px;height:38px;border-radius:10px;background:#f5f5f5;display:flex;align-items:center;justify-content:center;color:#f07800;font-size:16px;flex-shrink:0;}
+.cat-row .cr-name{flex:1;font-size:13px;font-weight:bold;}
+.cat-row .cr-arrow{color:#bbb;font-size:12px;}
+.drawer-theme-row{padding:12px 8px;border-top:1px solid #eee;margin-top:8px;display:flex;align-items:center;justify-content:space-between;}
+.drawer-theme-row span{font-size:13px;font-weight:bold;}
+.theme-toggle-btn{width:44px;height:24px;border-radius:20px;border:0;background:#ddd;position:relative;transition:.2s;}
+.theme-toggle-btn::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:.2s;}
+body.dark .theme-toggle-btn{background:var(--orange2);}
+body.dark .theme-toggle-btn::after{left:23px;}
+
+.shop-bar{position:fixed;left:0;right:0;bottom:0;z-index:1400;background:#fff;border-top:1px solid #e4e4e4;box-shadow:0 -6px 24px rgba(0,0,0,.10);display:flex;justify-content:space-around;align-items:stretch;padding:6px 2px calc(6px + env(safe-area-inset-bottom,0px));}
+.shop-bar-item{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;border:0;background:transparent;padding:6px 1px;color:#444;font-size:9px;font-weight:600;position:relative;transition:.15s;}
+.shop-bar-item i{font-size:18px;}
+.shop-bar-item:hover,.shop-bar-item.active{color:var(--orange3);}
+.shop-bar-item:hover i,.shop-bar-item.active i{transform:translateY(-2px);transition:.15s;}
+.shop-bar-item .bar-badge{position:absolute;top:2px;right:calc(50% - 18px);min-width:15px;height:15px;padding:0 4px;border-radius:20px;background:#ff4d00;color:#fff;font-size:9px;font-weight:bold;display:flex;align-items:center;justify-content:center;}
+.shop-bar-item.support i{color:#25D366;}
+.shop-bar-item.install{color:#0f9d58;}
+.shop-bar-item.install i{color:#0f9d58;}
+
+@media(max-width:1000px){
+  .category-grid{grid-template-columns:repeat(4,1fr);}
+  .products-grid{grid-template-columns:repeat(3,1fr);}
+}
+@media(max-width:700px){
+  .header-main{flex-wrap:wrap;}
+  .logo{font-size:16px;}
+  .play-badge{height:32px;}
+  .play-badge svg{height:32px;}
+  .search-wrap{order:3;flex-basis:100%;}
+  .header-actions{margin-left:auto;}
+  .slider{height:260px;}
+  .slide{padding:25px;}
+  .slide h1{font-size:28px;}
+  .slide p{font-size:13px;}
+  .slide-art{font-size:100px;right:0;}
+  .products-grid{grid-template-columns:repeat(2,1fr);gap:10px;}
+  .product-image-wrap{height:175px;}
+  .product-body{padding:10px;}
+  .product-name{font-size:13px;}
+  .current-price{font-size:16px;}
+  .product-actions{grid-template-columns:1fr;}
+  .category-grid{grid-template-columns:repeat(4,1fr);gap:7px;}
+  .category-card{padding:12px 5px;}
+  .category-icon{width:42px;height:42px;font-size:18px;}
+  .detail-grid{grid-template-columns:1fr;}
+  .detail-image{height:280px;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .form-grid{grid-template-columns:1fr;}
+  .form-group.full{grid-column:auto;}
+  .social-link{min-width:70px;padding:8px 10px;}
+  .social-link i{font-size:16px;}
+  .social-link span{font-size:9px;}
+  .rail-card{flex:0 0 160px;}
+  .rail-img{height:120px;}
+  .shop-bar-item{font-size:8px;}
+  .shop-bar-item i{font-size:16px;}
+  .marketing-banner h3{font-size:17px;}
+  .marketing-banner p{font-size:12px;}
+  .grid-promo{flex-direction:column;text-align:center;gap:8px;}
+}
+@media(max-width:400px){
+  .products-grid{grid-template-columns:repeat(2,1fr);}
+  .category-grid{grid-template-columns:repeat(4,1fr);}
+  .category-name{font-size:10px;}
+  .shop-bar-item span{font-size:7px;}
+}
+</style>
+</head>
+
+<body>
+
+<header class="top-header">
+  <div class="header-main">
+    <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.wayaseonlineshop.illie" target="_blank" rel="noopener" aria-label="Get it on Google Play">
+      <svg viewBox="0 0 646 200" xmlns="http://www.w3.org/2000/svg" role="img">
+        <rect x="0" y="0" width="646" height="200" rx="18" fill="#000"/>
+        <g transform="translate(24,40) scale(0.6)">
+          <path fill="#00D7FE" d="M10 0L138 64 109 92 10 12z"/>
+          <path fill="#00E676" d="M138 64l20 36-20 36L109 92z"/>
+          <path fill="#FFD400" d="M10 164l99-72 29 28z"/>
+          <path fill="#FF3A44" d="M10 0l99 72 29-8L10 12z"/>
+        </g>
+        <text x="180" y="90" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="400">GET IT ON</text>
+        <text x="180" y="152" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="62" font-weight="700">Google Play</text>
+      </svg>
+    </a>
+    <div class="logo">WAYASE <span>ONLINE SHOP</span></div>
+    <div class="search-wrap">
+      <input id="searchInput" type="search" placeholder="Search products..." oninput="renderProducts()">
+      <button class="search-btn" onclick="renderProducts()"><i class="fa-solid fa-search"></i></button>
+    </div>
+    <div class="header-actions">
+      <button class="header-icon" onclick="toggleTheme()" title="Toggle theme" id="themeBtn"><i class="fa-solid fa-moon" id="themeIcon"></i></button>
+      <button class="header-icon" onclick="openNotifications()" title="Notifications">
+        <i class="fa-solid fa-bell"></i><span class="badge" id="notificationBadge">0</span>
+      </button>
+      <button class="header-icon" onclick="openCart()" title="Shopping Cart">
+        <i class="fa-solid fa-cart-shopping"></i><span class="badge" id="cartBadge">0</span>
+      </button>
+      <button class="header-icon" onclick="openAccount()" title="Account">
+        <i class="fa-solid fa-user"></i>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="slider">
+    <div class="slides" id="slides">
+      <div class="slide orange">
+        <div class="slide-content">
+          <h1>Smart Technology</h1>
+          <p>Discover smartphones, electronics and modern technology at Wayase Online Shop.</p>
+          <button class="slide-btn" onclick="scrollToProducts()">Shop Now</button>
+        </div>
+        <div class="slide-art"><i class="fa-solid fa-mobile-screen-button"></i></div>
+      </div>
+      <div class="slide black">
+        <div class="slide-content">
+          <h1>Home & Lifestyle</h1>
+          <p>Upgrade your home with useful appliances, kitchenware, decor and more.</p>
+          <button class="slide-btn" onclick="scrollToProducts()">Explore</button>
+        </div>
+        <div class="slide-art"><i class="fa-solid fa-house"></i></div>
+      </div>
+      <div class="slide orange">
+        <div class="slide-content">
+          <h1>Fashion & Design</h1>
+          <p>Find stylish products for your everyday lifestyle.</p>
+          <button class="slide-btn" onclick="scrollToProducts()">Shop Fashion</button>
+        </div>
+        <div class="slide-art"><i class="fa-solid fa-shirt"></i></div>
+      </div>
+      <div class="slide black">
+        <div class="slide-content">
+          <h1>Wayase Deals</h1>
+          <p>Great products, great value and convenient WhatsApp ordering.</p>
+          <button class="slide-btn" onclick="scrollToProducts()">View Deals</button>
+        </div>
+        <div class="slide-art"><i class="fa-solid fa-tags"></i></div>
+      </div>
+    </div>
+    <button class="slider-control slider-prev" onclick="changeSlide(-1)"><i class="fa-solid fa-chevron-left"></i></button>
+    <button class="slider-control slider-next" onclick="changeSlide(1)"><i class="fa-solid fa-chevron-right"></i></button>
+    <div class="dots">
+      <button class="dot active" onclick="goSlide(0)"></button>
+      <button class="dot" onclick="goSlide(1)"></button>
+      <button class="dot" onclick="goSlide(2)"></button>
+      <button class="dot" onclick="goSlide(3)"></button>
+    </div>
+  </div>
+</section>
+
+<!-- MARKETING BANNER (moved up) -->
+<section class="marketing-banner">
+  <h3><i class="fa-solid fa-truck-fast"></i> Buy to get FREE Delivery</h3>
+  <p>Enjoy free delivery to <strong>Kikuubo, Nakasero, Arua Park</strong> &amp; <strong>Namirembe Bus Park</strong> on selected products above UGX 300,000.</p>
+  <button class="btn btn-orange" onclick="shopFreeDelivery()"><i class="fa-brands fa-whatsapp"></i> Shop Free Delivery Items</button>
+</section>
+
+<!-- NEW IN SHOP -->
+<section class="section" id="newArrivalsSection">
+  <div class="section-title">
+    <div>
+      <h2><i class="fa-solid fa-bolt" style="color:#f07800"></i> New in Shop</h2>
+      <p>Recently added products</p>
+    </div>
+  </div>
+  <div class="rail-wrap">
+    <div class="rail" id="newArrivalsRail">
+      <div class="loading" style="flex:0 0 100%">Loading new products...</div>
+    </div>
+  </div>
+</section>
+
+<!-- TOP DISCOUNTS -->
+<section class="section" id="topDiscountsSection">
+  <div class="section-title">
+    <div>
+      <h2><i class="fa-solid fa-fire" style="color:#e00"></i> Top Discounts</h2>
+      <p>Biggest savings &amp; lowest prices</p>
+    </div>
+  </div>
+  <div class="rail-wrap">
+    <div class="rail" id="topDiscountsRail">
+      <div class="loading" style="flex:0 0 100%">Loading discounts...</div>
+    </div>
+  </div>
+</section>
+
+<!-- MOST BOUGHT (moved up) -->
+<section class="section" id="mostBoughtSection">
+  <div class="section-title">
+    <div>
+      <h2><i class="fa-solid fa-crown" style="color:#d4a000"></i> Most Bought</h2>
+      <p>Popular products customers love</p>
+    </div>
+  </div>
+  <div class="rail-wrap">
+    <div class="rail" id="mostBoughtRail">
+      <div class="loading" style="flex:0 0 100%">Loading popular products...</div>
+    </div>
+  </div>
+</section>
+
+<!-- WOMEN'S CORNER (moved up) -->
+<section class="women-window" id="womenSection">
+  <div class="section-title">
+    <div>
+      <h2><i class="fa-solid fa-venus"></i> Women's Corner</h2>
+      <p>Fashion &amp; Beauty picks for her</p>
+    </div>
+  </div>
+  <div class="rail-wrap">
+    <div class="rail" id="womenRail">
+      <div class="loading" style="flex:0 0 100%">Loading women's products...</div>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="section">
+  <div class="section-title">
+    <div>
+      <h2>Shop by Category</h2>
+      <p>Explore our product categories</p>
+    </div>
+  </div>
+  <div class="category-grid" id="categoryGrid"></div>
+</section>
+
+<!-- TECH ZONE (new fancy slider) -->
+<section class="tech-window" id="techSection">
+  <div class="section-title">
+    <div>
+      <h2><i class="fa-solid fa-microchip"></i> The Tech Vault</h2>
+      <p>Cutting-edge electronics for tech lovers</p>
+    </div>
+  </div>
+  <div class="rail-wrap">
+    <div class="rail" id="techRail">
+      <div class="loading" style="flex:0 0 100%">Loading tech picks...</div>
+    </div>
+  </div>
+</section>
+
+<!-- CURRENTLY IN STOCK (with inline promo after every 12) -->
+<section class="section" id="productsSection">
+  <div class="section-title">
+    <div>
+      <h2><i class="fa-solid fa-circle-check" style="color:#2e7d32"></i> Currently in Stock</h2>
+      <p>Available products ready for delivery</p>
+    </div>
+    <span class="live-status" id="dataStatus">Connecting...</span>
+  </div>
+  <div class="stock-banner">
+    <i class="fa-solid fa-box-open"></i>
+    <p>All products below are available now in stock. Order via WhatsApp for fast delivery.</p>
+  </div>
+  <div class="filter-row" id="filterRow"></div>
+  <br>
+  <div class="products-grid" id="productsGrid">
+    <div class="loading"><i class="fa-solid fa-spinner fa-spin"></i> Loading products...</div>
+  </div>
+</section>
+
+<!-- HOT DEALS -->
+<section class="section" id="bottomDiscountsSection">
+  <div class="section-title">
+    <div>
+      <h2><i class="fa-solid fa-fire" style="color:#e00"></i> Hot Deals</h2>
+      <p>Limited-time price drops</p>
+    </div>
+  </div>
+  <div class="rail-wrap">
+    <div class="rail" id="bottomDiscountsRail">
+      <div class="loading" style="flex:0 0 100%">Loading hot deals...</div>
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL -->
+<section class="social-section">
+  <div class="social-inner">
+    <h2 style="color:#FF9F00">Follow Wayase Online Shop</h2>
+    <p style="color:#FF9F00">📞 +256 (0) 743 220 862 / +256 (0) 702 006 440</p>
+    <p style="color:#FF9F00">✉️ wayaseshop@gmail.com</p>
+    <p style="color:#FF9F00">📍 Deliveries all over Uganda and neighbouring countries on request</p>
+    <div class="social-grid">
+      <a id="socialX" class="social-link" href="#" onclick="socialClick('x');return false;"><i class="fa-brands fa-x-twitter"></i><span>X</span></a>
+      <a id="socialTikTok" class="social-link" href="#" onclick="socialClick('tiktok');return false;"><i class="fa-brands fa-tiktok"></i><span>TikTok</span></a>
+      <a id="socialWhatsApp" class="social-link" href="#" onclick="socialClick('whatsapp');return false;"><i class="fa-brands fa-whatsapp"></i><span>WhatsApp</span></a>
+      <a id="socialYouTube" class="social-link" href="#" onclick="socialClick('youtube');return false;"><i class="fa-brands fa-youtube"></i><span>YouTube</span></a>
+      <a id="socialFacebook" class="social-link" href="#" onclick="socialClick('facebook');return false;"><i class="fa-brands fa-facebook"></i><span>Facebook</span></a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-title">Developed and Designed by i7hills U.S.A 🇺🇸 🇺🇬</div>
+  <div class="footer-contact">illie@technologist.com | i7hills@icloud.com | +256 751 331 114 | +254 748 486 195</div>
+  <div class="footer-services">For Bio Tech | Television Broadcast Engineering | Advanced Communications Systems | Websites | Apps | I.C.T Services and Hosting</div>
+  <div class="footer-copy">Copyright © i7hills All rights reserved  <span id="yearSpan"> </span></div>
+</footer>
+
+<nav class="shop-bar" id="shopBar">
+  <button class="shop-bar-item" onclick="openCategoryDrawer()"><i class="fa-solid fa-bars"></i><span>Categories</span></button>
+  <button class="shop-bar-item" onclick="openCart()"><i class="fa-solid fa-cart-shopping"></i><span class="bar-badge" id="barCartBadge">0</span><span>Cart</span></button>
+  <button class="shop-bar-item" onclick="openPromotions()"><i class="fa-solid fa-tags"></i><span>Promos</span></button>
+  <button class="shop-bar-item" onclick="scrollToDiscounts()"><i class="fa-solid fa-fire"></i><span>Deals</span></button>
+  <button class="shop-bar-item" onclick="openAccount()"><i class="fa-solid fa-user"></i><span>Account</span></button>
+  <button class="shop-bar-item support" onclick="openSupport()"><i class="fa-brands fa-whatsapp"></i><span>Support</span></button>
+  <button class="shop-bar-item install" onclick="installApp()"><i class="fa-solid fa-download"></i><span>Install</span></button>
+  <button class="shop-bar-item" onclick="backToTop()"><i class="fa-solid fa-arrow-up"></i><span>Top</span></button>
+</nav>
+
+<!-- CATEGORIES DRAWER -->
+<div class="drawer-overlay" id="catDrawerOverlay" onclick="closeCategoryDrawer()"></div>
+<aside class="cat-drawer" id="catDrawer">
+  <div class="cat-drawer-head">
+    <h3><i class="fa-solid fa-bars"></i> All Categories</h3>
+    <button class="close" onclick="closeCategoryDrawer()">×</button>
+  </div>
+  <div class="cat-drawer-body">
+    <div class="quick-title">Quick Options</div>
+    <div class="quick-row" id="quickOptionsRow"></div>
+    <div class="all-cat-title">All Categories</div>
+    <div id="allCategoriesList"></div>
+    <div class="drawer-theme-row">
+      <span><i class="fa-solid fa-circle-half-stroke"></i> Dark Mode</span>
+      <button class="theme-toggle-btn" id="drawerThemeToggle" onclick="toggleTheme()"></button>
+    </div>
+  </div>
+</aside>
+
+<!-- MODALS -->
+<div class="overlay" id="accountModal"><div class="modal"><div class="modal-header"><h3>Wayase Account</h3><button class="close" onclick="closeModal('accountModal')">×</button></div><div class="modal-body">
+  <div id="loggedInView" style="display:none"><h3 id="accountName">Welcome</h3><p class="auth-note">You are signed in to your Wayase account.</p><button class="btn btn-black" style="width:100%" onclick="logoutUser()"><i class="fa-solid fa-right-from-bracket"></i> Logout</button><br><br><button class="btn btn-orange" style="width:100%;display:none" id="adminOpenButton" onclick="openAdminDashboard()"><i class="fa-solid fa-gauge"></i> Open Admin Dashboard</button></div>
+  <div id="authView">
+    <div class="auth-tabs"><button class="auth-tab active" id="loginTab" onclick="switchAuth('login')">Login</button><button class="auth-tab" id="registerTab" onclick="switchAuth('register')">Create Account</button></div>
+    <div id="loginForm"><input class="form-input" id="loginEmail" type="email" placeholder="Email address"><input class="form-input" id="loginPassword" type="password" placeholder="Password"><button class="btn btn-orange" style="width:100%" onclick="loginUser()">Login</button><br><br><button class="btn btn-black" style="width:100%" onclick="openAdminLogin()"><i class="fa-solid fa-shield-halved"></i> Admin Login</button></div>
+    <div id="registerForm" style="display:none"><input class="form-input" id="registerName" type="text" placeholder="Full name"><input class="form-input" id="registerEmail" type="email" placeholder="Email address"><input class="form-input" id="registerPassword" type="password" placeholder="Password"><button class="btn btn-orange" style="width:100%" onclick="registerUser()">Create Account</button></div>
+  </div>
+</div></div></div>
+
+<div class="overlay" id="adminLoginModal"><div class="modal"><div class="modal-header"><h3><i class="fa-solid fa-shield-halved"></i> Wayase Admin Login</h3><button class="close" onclick="closeModal('adminLoginModal')">×</button></div><div class="modal-body">
+  <p class="auth-note">Sign in with the existing Wayase administrator account.</p>
+  <input class="form-input" id="adminEmail" type="email" placeholder="Administrator email">
+  <input class="form-input" id="adminPassword" type="password" placeholder="Administrator password">
+  <button class="btn btn-black" style="width:100%" onclick="adminLogin()"><i class="fa-solid fa-lock"></i> Login to Dashboard</button>
+</div></div></div>
+
+<div class="overlay" id="productModal"><div class="modal large"><div class="modal-header"><h3>Product Details</h3><button class="close" onclick="closeModal('productModal')">×</button></div><div class="modal-body">
+  <div class="detail-grid">
+    <div><img id="detailImage" class="detail-image" src="" alt=""></div>
+    <div>
+      <div class="product-brand" id="detailBrand"></div>
+      <h2 class="detail-name" id="detailName"></h2>
+      <div class="price-row"><span class="current-price" id="detailPrice"></span><span class="original-price" id="detailOriginal"></span><span class="discount" id="detailDiscount"></span></div>
+      <div class="saving" id="detailSaving"></div>
+      <div class="stars" id="detailStars"></div>
+      <div class="detail-description" id="detailDescription"></div>
+      <div class="detail-actions"><button class="btn btn-orange" onclick="addDetailToCart()"><i class="fa-solid fa-cart-shopping"></i> Add to Cart</button><button class="btn btn-black" onclick="buyDetailWhatsApp()"><i class="fa-brands fa-whatsapp"></i> Buy via WhatsApp</button></div>
+      <div class="share-row" id="detailShareRow"></div>
+    </div>
+  </div>
+  <div class="review-box"><h3>Reviews &amp; Comments</h3><div id="detailReviewSummary"></div><div id="reviewFormArea">
+    <p class="auth-note">Click the stars to rate this product.</p>
+    <div class="review-stars" id="reviewStarsInput"><button class="review-star" onclick="selectReviewRating(1)">☆</button><button class="review-star" onclick="selectReviewRating(2)">☆</button><button class="review-star" onclick="selectReviewRating(3)">☆</button><button class="review-star" onclick="selectReviewRating(4)">☆</button><button class="review-star" onclick="selectReviewRating(5)">☆</button></div>
+    <textarea id="reviewComment" placeholder="Write your review or comment..."></textarea>
+    <button class="btn btn-orange" onclick="submitReview()">Submit Review</button>
+  </div><div id="reviewsList"></div></div>
+</div></div></div>
+
+<div class="overlay" id="cartModal"><div class="modal"><div class="modal-header"><h3><i class="fa-solid fa-cart-shopping"></i> Shopping Cart</h3><button class="close" onclick="closeModal('cartModal')">×</button></div><div class="modal-body"><div id="cartItems"></div><div class="cart-total"><span>Total</span><span id="cartTotal">UGX 0</span></div><button class="btn btn-orange" style="width:100%" onclick="checkoutWhatsApp()"><i class="fa-brands fa-whatsapp"></i> Order Cart via WhatsApp</button></div></div></div>
+
+<div class="overlay" id="promoModal"><div class="promo-popup"><img id="promoImage" class="promo-image" src="" alt=""><div class="promo-content"><h3 id="promoName"></h3><p id="promoText"></p><button class="btn btn-orange" style="width:100%" onclick="openPromoProduct()">View Product</button><br><br><button class="btn btn-outline" style="width:100%" onclick="closeModal('promoModal')">Close</button></div></div></div>
+
+<div class="overlay" id="adminDashboardModal"><div class="admin-panel"><div class="admin-header"><h2><i class="fa-solid fa-gauge-high"></i> WAYASE ADMIN DASHBOARD</h2><button class="close" onclick="closeModal('adminDashboardModal')">×</button></div>
+  <div class="admin-nav">
+    <button class="admin-nav-btn active" onclick="adminTab('dashboard',this)"><i class="fa-solid fa-chart-line"></i> Dashboard</button>
+    <button class="admin-nav-btn" onclick="adminTab('products',this)"><i class="fa-solid fa-box"></i> Products</button>
+    <button class="admin-nav-btn" onclick="adminTab('categories',this)"><i class="fa-solid fa-layer-group"></i> Categories</button>
+    <button class="admin-nav-btn" onclick="adminTab('orders',this)"><i class="fa-solid fa-cart-shopping"></i> Orders</button>
+    <button class="admin-nav-btn" onclick="adminTab('reviews',this)"><i class="fa-solid fa-star"></i> Reviews</button>
+    <button class="admin-nav-btn" onclick="adminTab('social',this)"><i class="fa-solid fa-share-nodes"></i> Social Media</button>
+    <button class="admin-nav-btn" onclick="adminLogout()"><i class="fa-solid fa-right-from-bracket"></i> Logout</button>
+  </div>
+  <div class="admin-content">
+    <div class="admin-tab active" id="adminTabDashboard">
+      <div class="stats">
+        <div class="stat"><i class="fa-solid fa-box"></i><strong id="statProducts">0</strong><span>Total Products</span></div>
+        <div class="stat"><i class="fa-solid fa-circle-check"></i><strong id="statActive">0</strong><span>Active Products</span></div>
+        <div class="stat"><i class="fa-solid fa-cart-shopping"></i><strong id="statOrders">0</strong><span>Orders</span></div>
+        <div class="stat"><i class="fa-solid fa-star"></i><strong id="statReviews">0</strong><span>Reviews</span></div>
+      </div>
+      <div class="stat"><h3>Wayase Store Administration</h3><br><p style="font-size:12px;color:#666;line-height:1.6">Use the navigation above to manage products, categories, orders, customer reviews and social media links.</p></div>
+    </div>
+    <div class="admin-tab" id="adminTabProducts">
+      <div class="admin-toolbar"><button class="btn btn-orange" onclick="openProductEditor()"><i class="fa-solid fa-plus"></i> Add Product</button><button class="btn btn-black" onclick="loadAdminProducts()"><i class="fa-solid fa-refresh"></i> Refresh</button></div>
+      <div class="admin-table-wrap"><table class="admin-table"><thead><tr><th>Image</th><th>Product</th><th>Price</th><th>Stock</th><th>Active</th><th>Actions</th></tr></thead><tbody id="adminProductsTable"></tbody></table></div>
+    </div>
+    <div class="admin-tab" id="adminTabCategories">
+      <div class="admin-toolbar"><button class="btn btn-orange" onclick="openCategoryEditor()"><i class="fa-solid fa-plus"></i> Add Category</button><button class="btn btn-black" onclick="loadAdminCategories()">Refresh</button></div>
+      <div class="admin-table-wrap"><table class="admin-table"><thead><tr><th>Name</th><th>Description</th><th>Actions</th></tr></thead><tbody id="adminCategoriesTable"></tbody></table></div>
+    </div>
+    <div class="admin-tab" id="adminTabOrders">
+      <div class="admin-toolbar"><button class="btn btn-black" onclick="loadAdminOrders()"><i class="fa-solid fa-refresh"></i> Refresh Orders</button></div>
+      <div class="admin-table-wrap"><table class="admin-table"><thead><tr><th>Customer</th><th>Phone</th><th>Amount</th><th>Status</th><th>Date</th><th>Update</th></tr></thead><tbody id="adminOrdersTable"></tbody></table></div>
+    </div>
+    <div class="admin-tab" id="adminTabReviews">
+      <div class="admin-toolbar"><button class="btn btn-black" onclick="loadAdminReviews()"><i class="fa-solid fa-refresh"></i> Refresh Reviews</button></div>
+      <div class="admin-table-wrap"><table class="admin-table"><thead><tr><th>Rating</th><th>Product</th><th>Comment</th><th>Date</th><th>Action</th></tr></thead><tbody id="adminReviewsTable"></tbody></table></div>
+    </div>
+    <div class="admin-tab" id="adminTabSocial">
+      <div class="social-admin"><h3>Wayase Social Media Links</h3><p class="auth-note">Add or update the official Wayase social-media links.</p>
+        <div class="social-admin-row"><i class="fa-brands fa-x-twitter"></i><input class="form-input" id="adminSocialX" placeholder="X profile URL"></div>
+        <div class="social-admin-row"><i class="fa-brands fa-tiktok"></i><input class="form-input" id="adminSocialTikTok" placeholder="TikTok profile URL"></div>
+        <div class="social-admin-row"><i class="fa-brands fa-whatsapp"></i><input class="form-input" id="adminSocialWhatsApp" placeholder="WhatsApp Channel URL"></div>
+        <div class="social-admin-row"><i class="fa-brands fa-youtube"></i><input class="form-input" id="adminSocialYouTube" placeholder="YouTube channel URL"></div>
+        <div class="social-admin-row"><i class="fa-brands fa-facebook"></i><input class="form-input" id="adminSocialFacebook" placeholder="Facebook page URL"></div>
+        <button class="btn btn-orange" onclick="saveSocialLinks()"><i class="fa-solid fa-save"></i> Save Social Media Links</button>
+      </div>
+    </div>
+  </div>
+</div></div>
+
+<div class="overlay" id="productEditorModal"><div class="modal large"><div class="modal-header"><h3 id="productEditorTitle">Add Product</h3><button class="close" onclick="closeModal('productEditorModal')">×</button></div><div class="modal-body">
+  <input type="hidden" id="editProductId">
+  <div class="form-grid">
+    <div class="form-group"><label class="form-label">Product Name</label><input class="form-input" id="productNameInput" placeholder="Samsung Galaxy A15"></div>
+    <div class="form-group"><label class="form-label">Brand</label><input class="form-input" id="productBrandInput" placeholder="Samsung"></div>
+    <div class="form-group"><label class="form-label">SKU</label><input class="form-input" id="productSkuInput" placeholder="WAY-SAM-A15"></div>
+    <div class="form-group"><label class="form-label">Category</label><select class="form-select" id="productCategoryInput"></select></div>
+    <div class="form-group"><label class="form-label">Price — UGX</label><input class="form-input" id="productPriceInput" type="number" placeholder="800000"></div>
+    <div class="form-group"><label class="form-label">Original Price — UGX</label><input class="form-input" id="productOriginalPriceInput" type="number" placeholder="1000000"></div>
+    <div class="form-group"><label class="form-label">Discount % (auto)</label><input class="form-input" id="productDiscountInput" type="number" readonly style="background:#f3f3f3;cursor:not-allowed"><small id="adminSavingPreview" style="font-size:11px;color:#d45100;font-weight:bold;display:block;margin-top:5px"></small></div>
+    <div class="form-group"><label class="form-label">Stock</label><input class="form-input" id="productStockInput" type="number" placeholder="10"></div>
+    <div class="form-group full"><label class="form-label">Description</label><textarea id="productDescriptionInput" placeholder="Describe the product..."></textarea></div>
+    <div class="form-group full"><label class="form-label">Product Image</label><input class="form-input" id="productImageInput" type="file" accept="image/*" onchange="previewProductImage(event)"><img id="productImagePreview" class="image-preview" alt="Preview"><p class="auth-note" style="margin-top:5px">JPG, PNG, WebP, and HEIC images are supported and automatically compressed to small JPGs for storage.</p></div>
+  </div>
+  <label class="checkbox-row"><input id="productFeaturedInput" type="checkbox"> Featured Product</label>
+  <label class="checkbox-row"><input id="productActiveInput" type="checkbox" checked> Active Product</label>
+  <button class="btn btn-orange" style="width:100%" onclick="saveProduct()"><i class="fa-solid fa-save"></i> Save Product</button>
+</div></div></div>
+
+<div class="overlay" id="categoryEditorModal"><div class="modal"><div class="modal-header"><h3 id="categoryEditorTitle">Add Category</h3><button class="close" onclick="closeModal('categoryEditorModal')">×</button></div><div class="modal-body">
+  <input type="hidden" id="editCategoryId">
+  <input class="form-input" id="categoryNameInput" placeholder="Electronics">
+  <textarea id="categoryDescriptionInput" placeholder="Category description..."></textarea>
+  <button class="btn btn-orange" style="width:100%" onclick="saveCategory()"><i class="fa-solid fa-save"></i> Save Category</button>
+</div></div></div>
+
+<div class="overlay" id="notificationModal"><div class="modal"><div class="modal-header"><h3><i class="fa-solid fa-bell"></i> Wayase Notifications</h3><button class="close" onclick="closeModal('notificationModal')">×</button></div><div class="modal-body"><p style="font-size:13px;color:#666">New product promotions and shop updates will appear here.</p><br><button class="btn btn-orange" style="width:100%" onclick="closeModal('notificationModal')">Continue Shopping</button></div></div></div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const SUPABASE_URL = "https://ovyufnxdlvipbmbxiojp.supabase.co";
+const SUPABASE_KEY = "sb_publishable_WF2EahSMMOC03RtA23oUHw_RFMDSssi";
+const db = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+
+const WHATSAPP_NUMBER = "256743220862";
+const PLAYSTORE_URL = "https://play.google.com/store/apps/details?id=com.wayaseonlineshop.illie";
+
+let products = [];
+let categories = [];
+let currentCategory = "all";
+let currentProduct = null;
+let selectedReviewRating = 0;
+let cart = JSON.parse(localStorage.getItem("wayase_cart") || "[]");
+let promoProduct = null;
+let currentUser = null;
+
+/* THEME */
+function applyTheme(theme){
+  if(theme === "dark") document.body.classList.add("dark");
+  else document.body.classList.remove("dark");
+  const icon = document.getElementById("themeIcon");
+  if(icon) icon.className = theme === "dark" ? "fa-solid fa-sun" : "fa-solid fa-moon";
+  try{ localStorage.setItem("wayase_theme", theme); }catch(e){}
+}
+function toggleTheme(){
+  const next = document.body.classList.contains("dark") ? "light" : "dark";
+  applyTheme(next);
+  toast(next === "dark" ? "Dark mode enabled" : "Light mode enabled");
+}
+(function initTheme(){
+  let saved = "light";
+  try{ saved = localStorage.getItem("wayase_theme") || "light"; }catch(e){}
+  applyTheme(saved);
+})();
+
+const CATEGORY_ICONS = {
+  electronics:"fa-mobile-screen-button", phones:"fa-mobile-screen-button", smartphones:"fa-mobile-screen-button",
+  computers:"fa-laptop", laptops:"fa-laptop", fashion:"fa-shirt", clothing:"fa-shirt", shoes:"fa-shoe-prints",
+  kitchen:"fa-kitchen-set", "kitchen ware":"fa-kitchen-set", decor:"fa-couch", decoration:"fa-couch",
+  bedding:"fa-bed", "home appliances":"fa-blender", appliances:"fa-blender", furniture:"fa-chair",
+  beauty:"fa-spray-can-sparkles", sports:"fa-futbol", automotive:"fa-car", groceries:"fa-basket-shopping",
+  books:"fa-book", baby:"fa-baby", accessories:"fa-gem"
+};
+function getCategoryIcon(name){
+  const key = String(name || "").toLowerCase().trim();
+  return CATEGORY_ICONS[key] || "fa-box-open";
+}
+
+const DEFAULT_CATEGORIES = [
+  {id:"default-electronics",name:"Electronics",description:"Phones, electronics and technology"},
+  {id:"default-fashion",name:"Fashion",description:"Clothing and fashion products"},
+  {id:"default-kitchen",name:"Kitchen Ware",description:"Kitchen tools and equipment"},
+  {id:"default-decor",name:"Decor",description:"Home decoration"},
+  {id:"default-bedding",name:"Beddings",description:"Bedsheets and bedding"},
+  {id:"default-appliances",name:"Home Appliances",description:"Home appliances"},
+  {id:"default-computers",name:"Computers",description:"Computers and laptops"},
+  {id:"default-shoes",name:"Shoes",description:"Footwear"}
+];
+
+function money(value){
+  return "UGX " + new Intl.NumberFormat("en-UG",{maximumFractionDigits:0}).format(Number(value || 0));
+}
+
+function svgPlaceholder(label){
+  const text = String(label || "Wayase Product").slice(0,30).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+  const svg =
+    '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800">' +
+      '<rect width="100%" height="100%" fill="#f0f0f0"/>' +
+      '<rect x="20" y="20" width="760" height="760" fill="none" stroke="#ddd" stroke-width="2"/>' +
+      '<text x="400" y="380" font-family="Arial, sans-serif" font-size="38" fill="#888" text-anchor="middle">' + text + '</text>' +
+      '<text x="400" y="440" font-family="Arial, sans-serif" font-size="20" fill="#bbb" text-anchor="middle">No Image Yet</text>' +
+    '</svg>';
+  return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+}
+
+function productImage(product){
+  if(!product) return svgPlaceholder("Wayase Product");
+  const url = product.image_url;
+  if(!url || typeof url !== "string" || !url.trim()) return svgPlaceholder(product.name);
+  const clean = url.trim();
+  const valid = clean.startsWith("http://") || clean.startsWith("https://") || clean.startsWith("data:image/");
+  return valid ? clean : svgPlaceholder(product.name);
+}
+
+document.addEventListener("error", function(e){
+  const img = e.target;
+  if(!img || img.tagName !== "IMG" || img.dataset.fallbackApplied === "1") return;
+  img.dataset.fallbackApplied = "1";
+  const label = img.getAttribute("alt") || "Wayase Product";
+  img.src = svgPlaceholder(label);
+}, true);
+
+(function(){
+  function check(){
+    const test = document.createElement("i");
+    test.className = "fa-solid fa-user";
+    test.style.cssText = "position:absolute;left:-9999px";
+    document.body.appendChild(test);
+    setTimeout(function(){
+      const family = (window.getComputedStyle(test).fontFamily || "").toLowerCase();
+      if(family.indexOf("font awesome") === -1){
+        document.documentElement.classList.add("fa-offline");
+        console.warn("Font Awesome failed — offline emoji icons active.");
+      }
+      test.remove();
+    }, 1500);
+  }
+  if(document.readyState === "loading") document.addEventListener("DOMContentLoaded", check);
+  else check();
+})();
+
+let toastTimer;
+function toast(message){
+  const el = document.getElementById("toast");
+  el.textContent = message;
+  el.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(()=>el.classList.remove("show"), 3500);
+}
+
+function openModal(id){ document.getElementById(id).classList.add("show"); }
+function closeModal(id){ document.getElementById(id).classList.remove("show"); }
+
+function escapeHtml(value){
+  return String(value ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#039;");
+}
+function escapeAttr(value){ return escapeHtml(value); }
+function capitalize(v){ return v ? String(v).charAt(0).toUpperCase() + String(v).slice(1) : ""; }
+function formatDate(v){
+  if(!v) return "";
+  try { return new Date(v).toLocaleDateString("en-UG",{year:"numeric",month:"short",day:"numeric"}); }
+  catch(e){ return ""; }
+}
+
+document.getElementById("yearSpan").textContent = new Date().getFullYear();
+
+/* CATEGORIES */
+async function loadCategories(){
+  try{
+    const {data,error} = await db.from("categories").select("*").order("name");
+    if(error){ console.error(error); categories = DEFAULT_CATEGORIES; }
+    else { categories = (data && data.length) ? data : DEFAULT_CATEGORIES; }
+  }catch(error){ console.error(error); categories = DEFAULT_CATEGORIES; }
+  renderCategories();
+  renderFilters();
+  renderQuickOptions();
+  renderAllCategoriesList();
+}
+
+function renderCategories(){
+  const grid = document.getElementById("categoryGrid");
+  grid.innerHTML = "";
+  categories.forEach(category=>{
+    const card = document.createElement("button");
+    card.className = "category-card";
+    card.innerHTML = `<div class="category-icon"><i class="fa-solid ${getCategoryIcon(category.name)}"></i></div><div class="category-name">${escapeHtml(category.name)}</div>`;
+    card.onclick = ()=>selectCategory(category.id);
+    grid.appendChild(card);
+  });
+}
+
+function renderFilters(){
+  const row = document.getElementById("filterRow");
+  row.innerHTML = "";
+  const all = document.createElement("button");
+  all.className = "filter-btn " + (currentCategory === "all" ? "active" : "");
+  all.textContent = "All Products";
+  all.onclick = ()=>{ currentCategory = "all"; renderFilters(); renderProducts(); };
+  row.appendChild(all);
+  categories.forEach(category=>{
+    const btn = document.createElement("button");
+    btn.className = "filter-btn " + (currentCategory === category.id ? "active" : "");
+    btn.textContent = category.name;
+    btn.onclick = ()=>{ currentCategory = category.id; renderFilters(); renderProducts(); };
+    row.appendChild(btn);
+  });
+}
+
+function renderQuickOptions(){
+  const row = document.getElementById("quickOptionsRow");
+  row.innerHTML = "";
+  categories.slice(0,10).forEach(cat=>{
+    const chip = document.createElement("button");
+    chip.className = "quick-chip";
+    chip.innerHTML = `<div class="qc-icon"><i class="fa-solid ${getCategoryIcon(cat.name)}"></i></div><span>${escapeHtml(cat.name)}</span>`;
+    chip.onclick = ()=>{ closeCategoryDrawer(); selectCategory(cat.id); };
+    row.appendChild(chip);
+  });
+}
+
+function renderAllCategoriesList(){
+  const list = document.getElementById("allCategoriesList");
+  list.innerHTML = "";
+  categories.forEach(cat=>{
+    const row = document.createElement("div");
+    row.className = "cat-row";
+    row.innerHTML = `
+      <div class="cr-icon"><i class="fa-solid ${getCategoryIcon(cat.name)}"></i></div>
+      <div class="cr-name">${escapeHtml(cat.name)}</div>
+      <div class="cr-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+    `;
+    row.onclick = ()=>{ closeCategoryDrawer(); selectCategory(cat.id); };
+    list.appendChild(row);
+  });
+}
+
+function selectCategory(id){
+  currentCategory = id;
+  renderFilters();
+  renderProducts();
+  document.getElementById("productsSection").scrollIntoView({behavior:"smooth"});
+}
+
+function openCategoryDrawer(){
+  document.getElementById("catDrawerOverlay").classList.add("show");
+  document.getElementById("catDrawer").classList.add("show");
+}
+function closeCategoryDrawer(){
+  document.getElementById("catDrawerOverlay").classList.remove("show");
+  document.getElementById("catDrawer").classList.remove("show");
+}
+
+/* PRODUCTS */
+async function loadProducts(){
+  const status = document.getElementById("dataStatus");
+  status.textContent = "Loading...";
+  status.classList.remove("empty");
+
+  try{
+    const {data,error} = await db.from("products").select("*").eq("active",true).order("created_at",{ascending:false});
+    if(error){
+      console.error("Supabase product error:", error);
+      products = [];
+      status.textContent = "No products";
+      status.classList.add("empty");
+    }else if(!data || !data.length){
+      products = [];
+      status.textContent = "No products yet";
+      status.classList.add("empty");
+    }else{
+      products = data;
+      status.textContent = "Live products";
+    }
+  }catch(error){
+    console.error(error);
+    products = [];
+    status.textContent = "No products";
+    status.classList.add("empty");
+  }
+
+  renderProducts();
+  renderNewArrivals();
+  renderTopDiscounts();
+  renderMostBought();
+  renderWomen();
+  renderTech();
+  renderBottomDiscounts();
+  updateStats();
+}
+
+/* Inline promotional card for grid */
+function createGridPromo(variant){
+  const div = document.createElement("div");
+  div.className = "grid-promo";
+  const promos = [
+    { icon:"fa-truck-fast", title:"FREE Delivery Available!", text:"Buy now and get free delivery to Kikuubo, Nakasero, Arua Park & Namirembe Bus Park on selected items." },
+    { icon:"fa-bolt", title:"Fast WhatsApp Ordering", text:"Tap any product to order instantly via WhatsApp — quick and easy!" },
+    { icon:"fa-fire", title:"Hot Deals Just for You", text:"Check out the Top Discounts and Hot Deals sections for the biggest savings." },
+    { icon:"fa-crown", title:"Most Bought Products", text:"See what other customers love — the Most Bought slider has the favorites." }
+  ];
+  const p = promos[variant % promos.length];
+  div.innerHTML = `<i class="fa-solid ${p.icon}"></i><div><strong>${p.title}</strong><p>${p.text}</p></div>`;
+  return div;
+}
+
+function renderProducts(){
+  const grid = document.getElementById("productsGrid");
+  const search = document.getElementById("searchInput").value.toLowerCase().trim();
+
+  let list = products.filter(product=>{
+    const matchesSearch = !search ||
+      String(product.name || "").toLowerCase().includes(search) ||
+      String(product.brand || "").toLowerCase().includes(search) ||
+      String(product.description || "").toLowerCase().includes(search);
+    const matchesCategory = currentCategory === "all" || String(product.category_id) === String(currentCategory);
+    return matchesSearch && matchesCategory;
+  });
+
+  if(!list.length){
+    grid.innerHTML = `<div class="loading" style="grid-column:1/-1"><i class="fa-solid fa-box-open" style="font-size:30px"></i><br><br>No products found.</div>`;
+    return;
+  }
+
+  grid.innerHTML = "";
+
+  // Insert a promo banner after every 12 products
+  let promoCounter = 0;
+  list.forEach((product, index)=>{
+    grid.appendChild(createProductCard(product));
+    if((index + 1) % 12 === 0 && (index + 1) < list.length){
+      grid.appendChild(createGridPromo(promoCounter));
+      promoCounter++;
+    }
+  });
+}
+
+function createProductCard(product){
+  const card = document.createElement("div");
+  card.className = "product-card";
+
+  const price = Number(product.price || 0);
+  const original = Number(product.original_price || product.price || 0);
+  const saving = Math.max(original - price, 0);
+  let discount = Number(product.discount || 0);
+  if(!discount && original > price) discount = Math.round((saving / original) * 100);
+
+  card.innerHTML = `
+    <div class="product-image-wrap">
+      <img class="product-image" src="${escapeAttr(productImage(product))}" alt="${escapeAttr(product.name)}" decoding="async">
+      ${discount > 0 ? `<div class="product-badge">-${discount}% OFF</div>` : ""}
+    </div>
+    <div class="product-body">
+      <div class="product-brand">${escapeHtml(product.brand || "Wayase")}</div>
+      <div class="product-name">${escapeHtml(product.name)}</div>
+      <div class="price-row">
+        <span class="current-price">${money(price)}</span>
+        ${original > price ? `<span class="original-price">${money(original)}</span>` : ""}
+      </div>
+      ${discount > 0 ? `<span class="discount">-${discount}% OFF</span>` : ""}
+      ${saving > 0 ? `<div class="saving">Save ${money(saving)}</div>` : ""}
+      <div class="stars" onclick="openProduct('${escapeAttr(product.id)}')">
+        <span class="star">☆</span><span class="star">☆</span><span class="star">☆</span><span class="star">☆</span><span class="star">☆</span>
+        <span class="review-count">(0)</span>
+      </div>
+      <div class="product-actions">
+        <button class="btn btn-orange" onclick="addToCart('${escapeAttr(product.id)}')"><i class="fa-solid fa-cart-shopping"></i> Add to Cart</button>
+        <button class="btn btn-black" onclick="buyWhatsApp('${escapeAttr(product.id)}')"><i class="fa-brands fa-whatsapp"></i> Buy via WhatsApp</button>
+      </div>
+      <div class="share-row">
+        <button class="share-btn" onclick="shareProduct('${escapeAttr(product.id)}','x')"><i class="fa-brands fa-x-twitter"></i></button>
+        <button class="share-btn" onclick="shareProduct('${escapeAttr(product.id)}','tiktok')"><i class="fa-brands fa-tiktok"></i></button>
+        <button class="share-btn" onclick="shareProduct('${escapeAttr(product.id)}','whatsapp')"><i class="fa-brands fa-whatsapp"></i></button>
+        <button class="share-btn" onclick="shareProduct('${escapeAttr(product.id)}','facebook')"><i class="fa-brands fa-facebook"></i></button>
+        <button class="share-btn" onclick="shareProduct('${escapeAttr(product.id)}','instagram')"><i class="fa-brands fa-instagram"></i></button>
+      </div>
+      <button class="btn btn-outline" style="width:100%;margin-top:8px" onclick="openProduct('${escapeAttr(product.id)}')">View Details &amp; Reviews</button>
+    </div>
+  `;
+  return card;
+}
+
+function createRailCard(product, tagText, tagClass){
+  const price = Number(product.price || 0);
+  const original = Number(product.original_price || product.price || 0);
+  const saving = Math.max(original - price, 0);
+  let discount = Number(product.discount || 0);
+  if(!discount && original > price) discount = Math.round((saving / original) * 100);
+
+  const card = document.createElement("div");
+  card.className = "rail-card";
+  card.innerHTML = `
+    <div class="rail-img">
+      <img src="${escapeAttr(productImage(product))}" alt="${escapeAttr(product.name)}" loading="lazy">
+      ${tagText ? `<div class="rail-tag ${tagClass||''}">${escapeHtml(tagText)}</div>` : ""}
+    </div>
+    <div class="rail-body">
+      <div class="rail-brand">${escapeHtml(product.brand || "Wayase")}</div>
+      <div class="rail-name">${escapeHtml(product.name)}</div>
+      <div><span class="rail-price">${money(price)}</span>${original>price?`<span class="rail-old">${money(original)}</span>`:""}</div>
+      ${discount>0?`<span class="rail-off">-${discount}% OFF</span>`:""}
+    </div>
+  `;
+  card.onclick = ()=>openProduct(product.id);
+  return card;
+}
+
+const railAutoTimers = {};
+function startRailAutoSlide(railId){
+  if(railAutoTimers[railId]) clearInterval(railAutoTimers[railId]);
+  railAutoTimers[railId] = setInterval(()=>{
+    const rail = document.getElementById(railId);
+    if(!rail) return;
+    const firstCard = rail.querySelector(".rail-card");
+    if(!firstCard) return;
+    const step = firstCard.offsetWidth + 14;
+    const maxScroll = rail.scrollWidth - rail.clientWidth;
+    if(rail.scrollLeft >= maxScroll - 10){
+      rail.scrollTo({ left: 0, behavior: "smooth" });
+    } else {
+      rail.scrollBy({ left: step, behavior: "smooth" });
+    }
+  }, 3500);
+}
+
+function renderNewArrivals(){
+  const rail = document.getElementById("newArrivalsRail");
+  rail.innerHTML = "";
+  const list = products.slice(0, 12);
+  if(!list.length){
+    rail.innerHTML = `<div class="loading" style="flex:0 0 100%">No new products yet.</div>`;
+    return;
+  }
+  list.forEach(p => rail.appendChild(createRailCard(p, "NEW", "")));
+  startRailAutoSlide("newArrivalsRail");
+}
+
+function computeDiscountList(){
+  return products.map(p=>{
+    const price = Number(p.price || 0);
+    const original = Number(p.original_price || p.price || 0);
+    const saving = Math.max(original - price, 0);
+    let discount = Number(p.discount || 0);
+    if(!discount && original > price) discount = Math.round((saving / original) * 100);
+    return { product:p, discount, saving, price };
+  }).filter(x => x.discount > 0 || x.saving > 0)
+    .sort((a,b)=> b.discount - a.discount || a.price - b.price);
+}
+
+function renderTopDiscounts(){
+  const rail = document.getElementById("topDiscountsRail");
+  rail.innerHTML = "";
+  const scored = computeDiscountList().slice(0, 12);
+  if(!scored.length){
+    rail.innerHTML = `<div class="loading" style="flex:0 0 100%">No discounts available yet.</div>`;
+    return;
+  }
+  scored.forEach(item => rail.appendChild(createRailCard(item.product, `-${item.discount}%`, "hot")));
+  startRailAutoSlide("topDiscountsRail");
+}
+
+function renderBottomDiscounts(){
+  const rail = document.getElementById("bottomDiscountsRail");
+  rail.innerHTML = "";
+  const scored = computeDiscountList().slice(0, 12);
+  if(!scored.length){
+    rail.innerHTML = `<div class="loading" style="flex:0 0 100%">No hot deals yet.</div>`;
+    return;
+  }
+  scored.forEach(item => rail.appendChild(createRailCard(item.product, `-${item.discount}%`, "hot")));
+  startRailAutoSlide("bottomDiscountsRail");
+}
+
+function renderMostBought(){
+  const rail = document.getElementById("mostBoughtRail");
+  rail.innerHTML = "";
+  if(!products.length){
+    rail.innerHTML = `<div class="loading" style="flex:0 0 100%">No popular products yet.</div>`;
+    return;
+  }
+  const shuffled = [...products].sort(()=> Math.random() - 0.5).slice(0, 12);
+  shuffled.forEach(p => rail.appendChild(createRailCard(p, "POPULAR", "bought")));
+  startRailAutoSlide("mostBoughtRail");
+}
+
+function renderWomen(){
+  const rail = document.getElementById("womenRail");
+  rail.innerHTML = "";
+
+  const womenCats = categories.filter(c=>{
+    const n = String(c.name || "").toLowerCase();
+    return n.includes("fashion") || n.includes("beauty");
+  });
+  const womenCatIds = womenCats.map(c => String(c.id));
+
+  const list = products.filter(p => {
+    const catId = String(p.category_id || "");
+    if(womenCatIds.includes(catId)) return true;
+    const name = String(p.name || "").toLowerCase();
+    const desc = String(p.description || "").toLowerCase();
+    const brand = String(p.brand || "").toLowerCase();
+    const keywords = ["women","woman","lady","ladies","girl","dress","skirt","blouse","heels","purse","handbag","makeup","lipstick","beauty","fashion","jewelry","earring","necklace","bracelet","wig","cosmetic","perfume"];
+    return keywords.some(k => name.includes(k) || desc.includes(k) || brand.includes(k));
+  }).slice(0, 12);
+
+  if(!list.length){
+    rail.innerHTML = `<div class="loading" style="flex:0 0 100%;background:rgba(255,255,255,.7)">No women's products yet. Check back soon!</div>`;
+    return;
+  }
+  list.forEach(p => rail.appendChild(createRailCard(p, "FOR HER", "women")));
+  startRailAutoSlide("womenRail");
+}
+
+/* Tech Vault - Electronics only */
+function renderTech(){
+  const rail = document.getElementById("techRail");
+  rail.innerHTML = "";
+
+  const techCats = categories.filter(c=>{
+    const n = String(c.name || "").toLowerCase();
+    return n.includes("electronics") || n.includes("computer") || n.includes("phone") || n.includes("laptop");
+  });
+  const techCatIds = techCats.map(c => String(c.id));
+
+  const list = products.filter(p => {
+    const catId = String(p.category_id || "");
+    if(techCatIds.includes(catId)) return true;
+    const name = String(p.name || "").toLowerCase();
+    const desc = String(p.description || "").toLowerCase();
+    const brand = String(p.brand || "").toLowerCase();
+    const keywords = ["phone","smartphone","laptop","computer","tv","television","tablet","camera","headphone","earphone","speaker","charger","powerbank","gadget","electronic","tech","pc","monitor","keyboard","mouse","router","smart"];
+    return keywords.some(k => name.includes(k) || desc.includes(k) || brand.includes(k));
+  }).slice(0, 12);
+
+  if(!list.length){
+    rail.innerHTML = `<div class="loading" style="flex:0 0 100%;background:rgba(255,255,255,.7)">No tech products yet. Check back soon!</div>`;
+    return;
+  }
+  list.forEach(p => rail.appendChild(createRailCard(p, "TECH", "tech")));
+  startRailAutoSlide("techRail");
+}
+
+function scrollToDiscounts(){
+  document.getElementById("topDiscountsSection").scrollIntoView({behavior:"smooth"});
+}
+
+function shopFreeDelivery(){
+  const eligible = products.filter(p => Number(p.price || 0) >= 300000);
+  if(!eligible.length){
+    toast("No free-delivery items available yet.");
+    return;
+  }
+  const random = eligible[Math.floor(Math.random() * eligible.length)];
+  const text = `Hello Wayase Online Shop,\n\nI want to order this product for FREE delivery (Kikuubo / Nakasero / Arua Park / Namirembe Bus Park):\n\nProduct: ${random.name}\nPrice: ${money(random.price)}\n\nPlease confirm.`;
+  window.open("https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(text), "_blank");
+}
+
+function backToTop(){
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function findProduct(id){
+  return products.find(p => String(p.id) === String(id));
+}
+
+async function openProduct(id){
+  const product = findProduct(id);
+  if(!product) return;
+  currentProduct = product;
+
+  document.getElementById("detailImage").src = productImage(product);
+  document.getElementById("detailName").textContent = product.name;
+  document.getElementById("detailBrand").textContent = product.brand || "Wayase";
+
+  const price = Number(product.price || 0);
+  const original = Number(product.original_price || product.price || 0);
+  const saving = Math.max(original - price, 0);
+  let discount = Number(product.discount || 0);
+  if(!discount && original > price) discount = Math.round(saving / original * 100);
+
+  document.getElementById("detailPrice").textContent = money(price);
+  document.getElementById("detailOriginal").textContent = original > price ? money(original) : "";
+  document.getElementById("detailDiscount").textContent = discount > 0 ? "-" + discount + "% OFF" : "";
+  document.getElementById("detailSaving").textContent = saving > 0 ? "Save " + money(saving) : "";
+  document.getElementById("detailDescription").textContent = product.description || "Quality product from Wayase Online Shop.";
+
+  document.getElementById("detailShareRow").innerHTML = `
+    <button class="share-btn" onclick="shareProduct('${escapeAttr(product.id)}','x')"><i class="fa-brands fa-x-twitter"></i></button>
+    <button class="share-btn" onclick="shareProduct('${escapeAttr(product.id)}','tiktok')"><i class="fa-brands fa-tiktok"></i></button>
+    <button class="share-btn" onclick="shareProduct('${escapeAttr(product.id)}','whatsapp')"><i class="fa-brands fa-whatsapp"></i></button>
+    <button class="share-btn" onclick="shareProduct('${escapeAttr(product.id)}','facebook')"><i class="fa-brands fa-facebook"></i></button>
+    <button class="share-btn" onclick="shareProduct('${escapeAttr(product.id)}','instagram')"><i class="fa-brands fa-instagram"></i></button>
+  `;
+
+  selectedReviewRating = 0;
+  updateReviewStars();
+  document.getElementById("reviewComment").value = "";
+  openModal("productModal");
+  await loadReviews(product.id);
+}
+
+function addDetailToCart(){ if(currentProduct) addToCart(currentProduct.id); }
+
+function whatsappText(product){
+  const price = money(product.price);
+  const rawImage = productImage(product);
+  const safe = typeof rawImage === "string" && rawImage.startsWith("http") && rawImage.length < 300;
+  const imageLine = safe ? `\nImage: ${rawImage}` : "";
+  return `Hello Wayase Online Shop,\n\nI would like to buy:\n\nProduct: ${product.name}\nPrice: ${price}${imageLine}\n\nPlease let me know availability and delivery details.`;
+}
+
+async function buyWhatsApp(id){
+  const product = findProduct(id);
+  if(!product) return;
+  window.open("https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(whatsappText(product)), "_blank");
+}
+async function buyDetailWhatsApp(){ if(currentProduct) await buyWhatsApp(currentProduct.id); }
+
+function saveCart(){
+  localStorage.setItem("wayase_cart", JSON.stringify(cart));
+  updateCartBadge();
+}
+
+function addToCart(id){
+  const product = findProduct(id);
+  if(!product){ toast("Product not found."); return; }
+  const existing = cart.find(i => String(i.id) === String(id));
+  if(existing) existing.quantity++;
+  else cart.push({ id: product.id, quantity: 1 });
+  saveCart();
+  toast(product.name + " added to cart.");
+}
+
+function updateCartBadge(){
+  const total = cart.reduce((s,i)=> s + Number(i.quantity || 0), 0);
+  document.getElementById("cartBadge").textContent = total;
+  const bar = document.getElementById("barCartBadge");
+  if(bar) bar.textContent = total;
+}
+
+function openCart(){ renderCart(); openModal("cartModal"); }
+
+function renderCart(){
+  const container = document.getElementById("cartItems");
+  if(!cart.length){
+    container.innerHTML = `<div class="loading"><i class="fa-solid fa-cart-shopping"></i><br><br>Your cart is empty.</div>`;
+    document.getElementById("cartTotal").textContent = "UGX 0";
+    return;
+  }
+  let total = 0;
+  container.innerHTML = "";
+  cart.forEach(item=>{
+    const product = findProduct(item.id);
+    if(!product) return;
+    const qty = Number(item.quantity || 1);
+    const price = Number(product.price || 0);
+    total += price * qty;
+    const div = document.createElement("div");
+    div.className = "cart-item";
+    div.innerHTML = `
+      <img src="${escapeAttr(productImage(product))}" alt="${escapeAttr(product.name)}">
+      <div class="cart-info">
+        <div class="cart-name">${escapeHtml(product.name)}</div>
+        <div class="cart-price">${money(price)}</div>
+        <div class="qty-row">
+          <button class="qty-btn" onclick="changeQuantity('${escapeAttr(product.id)}',-1)">−</button>
+          <strong>${qty}</strong>
+          <button class="qty-btn" onclick="changeQuantity('${escapeAttr(product.id)}',1)">+</button>
+          <button class="qty-btn" onclick="removeCartItem('${escapeAttr(product.id)}')"><i class="fa-solid fa-trash"></i></button>
+        </div>
+      </div>
+    `;
+    container.appendChild(div);
+  });
+  document.getElementById("cartTotal").textContent = money(total);
+}
+
+function changeQuantity(id, change){
+  const item = cart.find(i => String(i.id) === String(id));
+  if(!item) return;
+  item.quantity += change;
+  if(item.quantity <= 0) cart = cart.filter(i => String(i.id) !== String(id));
+  saveCart(); renderCart();
+}
+
+function removeCartItem(id){
+  cart = cart.filter(i => String(i.id) !== String(id));
+  saveCart(); renderCart();
+}
+
+async function checkoutWhatsApp(){
+  if(!cart.length){ toast("Your cart is empty."); return; }
+  let total = 0;
+  let message = "Hello Wayase Online Shop,\n\nI would like to order:\n\n";
+  cart.forEach(item=>{
+    const product = findProduct(item.id);
+    if(!product) return;
+    const qty = Number(item.quantity || 1);
+    const subtotal = Number(product.price || 0) * qty;
+    total += subtotal;
+    message += `${product.name} x ${qty} — ${money(subtotal)}\n`;
+  });
+  message += `\nTotal: ${money(total)}\n\nPlease confirm availability and delivery details.`;
+  if(message.length > 1800) message = message.substring(0,1800) + "...";
+  window.open("https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(message), "_blank");
+}
+
+async function loadReviews(productId){
+  const list = document.getElementById("reviewsList");
+  const summary = document.getElementById("detailReviewSummary");
+  list.innerHTML = `<p class="auth-note">Loading reviews...</p>`;
+  try{
+    const {data,error} = await db.from("reviews").select("*").eq("product_id", productId).order("created_at",{ascending:false});
+    if(error){ console.error(error); list.innerHTML = `<p class="auth-note">Reviews could not be loaded.</p>`; summary.innerHTML = ""; return; }
+    const reviews = data || [];
+    const average = reviews.length ? (reviews.reduce((s,r)=> s + Number(r.rating||0),0) / reviews.length).toFixed(1) : "0";
+    summary.innerHTML = `<div class="stars"><span style="font-weight:bold">${average}/5</span><span class="review-count">(${reviews.length} review${reviews.length===1?"":"s"})</span></div>`;
+    if(!reviews.length){ list.innerHTML = `<p class="auth-note">No reviews yet. Be the first to review this product.</p>`; return; }
+    list.innerHTML = "";
+    reviews.forEach(review=>{
+      const item = document.createElement("div");
+      item.className = "review-item";
+      let stars = "";
+      for(let i=1;i<=5;i++) stars += i <= Number(review.rating) ? "★" : "☆";
+      item.innerHTML = `
+        <div class="review-item-head">
+          <span class="review-user">Customer</span>
+          <span class="review-date">${formatDate(review.created_at)}</span>
+        </div>
+        <div style="color:#ff9d00">${stars}</div>
+        <div class="review-comment">${escapeHtml(review.comment || "")}</div>
+      `;
+      list.appendChild(item);
+    });
+  }catch(error){
+    console.error(error);
+    list.innerHTML = `<p class="auth-note">Unable to load reviews.</p>`;
+  }
+}
+
+function selectReviewRating(rating){ selectedReviewRating = rating; updateReviewStars(); }
+
+function updateReviewStars(){
+  const stars = document.querySelectorAll("#reviewStarsInput .review-star");
+  stars.forEach((star,index)=>{
+    if(index < selectedReviewRating){ star.textContent = "★"; star.classList.add("selected"); }
+    else { star.textContent = "☆"; star.classList.remove("selected"); }
+  });
+}
+
+async function submitReview(){
+  if(!currentProduct) return;
+  if(!currentUser){ toast("Please login before writing a review."); openAccount(); return; }
+  if(selectedReviewRating < 1 || selectedReviewRating > 5){ toast("Please select a star rating."); return; }
+  const comment = document.getElementById("reviewComment").value.trim();
+  if(!comment){ toast("Please write a comment."); return; }
+  try{
+    const {error} = await db.from("reviews").insert({ product_id: currentProduct.id, user_id: currentUser.id, rating: selectedReviewRating, comment: comment });
+    if(error){
+      console.error(error);
+      if(error.code === "23505") toast("You have already reviewed this product.");
+      else toast(error.message || "Could not submit review.");
+      return;
+    }
+    toast("Thank you for your review.");
+    document.getElementById("reviewComment").value = "";
+    selectedReviewRating = 0;
+    updateReviewStars();
+    await loadReviews(currentProduct.id);
+  }catch(error){ console.error(error); toast("Review submission failed."); }
+}
+
+function productShareUrl(product){
+  return location.href.split("#")[0] + "#product=" + encodeURIComponent(product.id);
+}
+
+async function shareProduct(id, platform){
+  const product = findProduct(id);
+  if(!product) return;
+  const url = productShareUrl(product);
+  const text = `${product.name} — ${money(product.price)}\nSave ${money(Math.max(Number(product.original_price||0)-Number(product.price||0),0))}\nShop with Wayase Online Shop.`;
+
+  if(platform === "x"){ window.open("https://twitter.com/intent/tweet?text=" + encodeURIComponent(text) + "&url=" + encodeURIComponent(url), "_blank"); return; }
+  if(platform === "facebook"){ window.open("https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(url), "_blank"); return; }
+  if(platform === "whatsapp"){ window.open("https://wa.me/?text=" + encodeURIComponent(text + "\n\n" + url), "_blank"); return; }
+  if(platform === "tiktok" || platform === "instagram"){
+    if(navigator.share){
+      try{ await navigator.share({title:product.name,text:text,url:url}); return; }catch(e){ console.log(e); }
+    }
+    try{
+      await navigator.clipboard.writeText(text + "\n" + url);
+      toast("Product information copied. Open " + (platform === "tiktok" ? "TikTok" : "Instagram") + " and share it.");
+    }catch(e){ toast("Product link: " + url); }
+  }
+}
+
+function openAccount(){
+  if(currentUser){
+    document.getElementById("loggedInView").style.display = "block";
+    document.getElementById("authView").style.display = "none";
+  }else{
+    document.getElementById("loggedInView").style.display = "none";
+    document.getElementById("authView").style.display = "block";
+  }
+  openModal("accountModal");
+}
+
+function switchAuth(type){
+  const login = type === "login";
+  document.getElementById("loginForm").style.display = login ? "block" : "none";
+  document.getElementById("registerForm").style.display = login ? "none" : "block";
+  document.getElementById("loginTab").classList.toggle("active", login);
+  document.getElementById("registerTab").classList.toggle("active", !login);
+}
+
+async function registerUser(){
+  const name = document.getElementById("registerName").value.trim();
+  const email = document.getElementById("registerEmail").value.trim();
+  const password = document.getElementById("registerPassword").value;
+  if(!name || !email || !password){ toast("Please complete all fields."); return; }
+  if(password.length < 6){ toast("Password must be at least 6 characters."); return; }
+  try{
+    const {data,error} = await db.auth.signUp({ email, password, options:{ data:{ full_name:name } } });
+    if(error){ toast(error.message); return; }
+    toast(data.session ? "Account created successfully." : "Account created. Check your email if confirmation is required.");
+    if(data.session){ currentUser = data.user; updateAuthUI(); closeModal("accountModal"); }
+  }catch(error){ console.error(error); toast("Registration failed."); }
+}
+
+async function loginUser(){
+  const email = document.getElementById("loginEmail").value.trim();
+  const password = document.getElementById("loginPassword").value;
+  if(!email || !password){ toast("Enter your email and password."); return; }
+  try{
+    const {data,error} = await db.auth.signInWithPassword({ email, password });
+    if(error){ toast(error.message); return; }
+    currentUser = data.user;
+    updateAuthUI();
+    closeModal("accountModal");
+    toast("Welcome back.");
+  }catch(error){ console.error(error); toast("Login failed."); }
+}
+
+async function logoutUser(){
+  await db.auth.signOut();
+  currentUser = null;
+  updateAuthUI();
+  closeModal("accountModal");
+  toast("You have been logged out.");
+}
+
+function updateAuthUI(){
+  if(!currentUser) return;
+  document.getElementById("accountName").textContent = "Welcome, " + (currentUser.user_metadata?.full_name || currentUser.email || "Customer");
+  checkAdminRole();
+}
+
+async function checkAdminRole(){
+  if(!currentUser){ document.getElementById("adminOpenButton").style.display = "none"; return; }
+  try{
+    const {data,error} = await db.from("profiles").select("role,full_name").eq("id", currentUser.id).maybeSingle();
+    if(!error && data && data.role === "admin") document.getElementById("adminOpenButton").style.display = "block";
+    else document.getElementById("adminOpenButton").style.display = "none";
+  }catch(error){ console.error(error); }
+}
+
+function openAdminLogin(){ closeModal("accountModal"); openModal("adminLoginModal"); }
+
+async function adminLogin(){
+  const email = document.getElementById("adminEmail").value.trim();
+  const password = document.getElementById("adminPassword").value;
+  if(!email || !password){ toast("Enter administrator email and password."); return; }
+  try{
+    const {data,error} = await db.auth.signInWithPassword({ email, password });
+    if(error){ toast(error.message); return; }
+    const user = data.user;
+    const {data:profile,error:profileError} = await db.from("profiles").select("role,full_name").eq("id", user.id).maybeSingle();
+    if(profileError || !profile || profile.role !== "admin"){
+      await db.auth.signOut();
+      toast("This account is not an administrator.");
+      return;
+    }
+    currentUser = user;
+    closeModal("adminLoginModal");
+    openAdminDashboard();
+    toast("Administrator access granted.");
+  }catch(error){ console.error(error); toast("Admin login failed."); }
+}
+
+function openAdminDashboard(){
+  if(!currentUser){ openAdminLogin(); return; }
+  openModal("adminDashboardModal");
+  loadAdminProducts();
+  loadAdminCategories();
+  loadAdminOrders();
+  loadAdminReviews();
+  loadSocialLinks();
+  updateStats();
+}
+
+function adminTab(tab, button){
+  document.querySelectorAll(".admin-tab").forEach(el => el.classList.remove("active"));
+  document.getElementById("adminTab" + capitalize(tab)).classList.add("active");
+  document.querySelectorAll(".admin-nav-btn").forEach(el => el.classList.remove("active"));
+  button.classList.add("active");
+  if(tab === "products") loadAdminProducts();
+  if(tab === "categories") loadAdminCategories();
+  if(tab === "orders") loadAdminOrders();
+  if(tab === "reviews") loadAdminReviews();
+  if(tab === "social") loadSocialLinks();
+}
+
+async function loadAdminProducts(){
+  const tbody = document.getElementById("adminProductsTable");
+  tbody.innerHTML = `<tr><td colspan="6">Loading products...</td></tr>`;
+  const {data,error} = await db.from("products").select("*").order("created_at",{ascending:false});
+  if(error){ tbody.innerHTML = `<tr><td colspan="6">${escapeHtml(error.message)}</td></tr>`; return; }
+  if(!data || !data.length){ tbody.innerHTML = `<tr><td colspan="6">No products yet. Click "Add Product".</td></tr>`; return; }
+  tbody.innerHTML = "";
+  data.forEach(product=>{
+    const row = document.createElement("tr");
+    row.innerHTML = `
+      <td><img class="admin-product-img" src="${escapeAttr(productImage(product))}" alt="${escapeAttr(product.name)}"></td>
+      <td><strong>${escapeHtml(product.name)}</strong><br><small>${escapeHtml(product.brand||"")}</small></td>
+      <td>${money(product.price)}</td>
+      <td>${product.stock ?? 0}</td>
+      <td>${product.active ? "Yes" : "No"}</td>
+      <td>
+        <button class="action-btn edit-btn" onclick="editProduct('${escapeAttr(product.id)}')"><i class="fa-solid fa-pen"></i> Edit</button>
+        <button class="action-btn delete-btn" onclick="deleteProduct('${escapeAttr(product.id)}')"><i class="fa-solid fa-trash"></i> Delete</button>
+      </td>
+    `;
+    tbody.appendChild(row);
+  });
+}
+
+function openProductEditor(product=null){
+  document.getElementById("editProductId").value = product ? product.id : "";
+  document.getElementById("productEditorTitle").textContent = product ? "Edit Product" : "Add Product";
+  document.getElementById("productNameInput").value = product?.name || "";
+  document.getElementById("productBrandInput").value = product?.brand || "";
+  document.getElementById("productSkuInput").value = product?.sku || "";
+
+  const select = document.getElementById("productCategoryInput");
+  select.innerHTML = `<option value="">Select Category</option>`;
+  categories.forEach(c=>{
+    const opt = document.createElement("option");
+    opt.value = c.id;
+    opt.textContent = c.name;
+    if(product && String(product.category_id) === String(c.id)) opt.selected = true;
+    select.appendChild(opt);
+  });
+
+  document.getElementById("productPriceInput").value = product?.price || "";
+  document.getElementById("productOriginalPriceInput").value = product?.original_price || "";
+  document.getElementById("productDiscountInput").value = product?.discount || "";
+  document.getElementById("productStockInput").value = product?.stock || "";
+  document.getElementById("productDescriptionInput").value = product?.description || "";
+  document.getElementById("productFeaturedInput").checked = !!product?.featured;
+  document.getElementById("productActiveInput").checked = product ? !!product.active : true;
+
+  document.getElementById("productImageInput").value = "";
+
+  const preview = document.getElementById("productImagePreview");
+  if(product?.image_url){ preview.src = product.image_url; preview.style.display = "block"; }
+  else preview.style.display = "none";
+
+  window.__currentImageUrl = product?.image_url || "";
+
+  document.getElementById("productPriceInput").oninput = recalcProductDiscount;
+  document.getElementById("productOriginalPriceInput").oninput = recalcProductDiscount;
+  recalcProductDiscount();
+
+  openModal("productEditorModal");
+}
+
+function recalcProductDiscount(){
+  const priceEl = document.getElementById("productPriceInput");
+  const originalEl = document.getElementById("productOriginalPriceInput");
+  const discountEl = document.getElementById("productDiscountInput");
+  if(!priceEl || !originalEl || !discountEl) return;
+  const price = Number(priceEl.value || 0);
+  const original = Number(originalEl.value || 0);
+  let discount = 0;
+  if(original > 0 && price > 0 && original > price) discount = Math.round(((original - price) / original) * 100);
+  discountEl.value = discount > 0 ? discount : 0;
+  const savingEl = document.getElementById("adminSavingPreview");
+  if(savingEl){
+    const saving = Math.max(original - price, 0);
+    savingEl.textContent = saving > 0 ? "Customer saves: " + money(saving) : "";
+  }
+}
+
+function editProduct(id){
+  db.from("products").select("*").eq("id",id).single().then(({data,error})=>{
+    if(error){ toast(error.message); return; }
+    openProductEditor(data);
+  });
+}
+
+function previewProductImage(event){
+  const file = event.target.files[0];
+  if(!file) return;
+  if(!file.type.startsWith("image/") && !file.name.toLowerCase().match(/\.(heic|heif)$/)){
+    toast("Please select an image file."); event.target.value = ""; return;
+  }
+  if(file.size > 25 * 1024 * 1024){
+    toast("Image is too large. Please pick one under 25MB."); event.target.value = ""; return;
+  }
+  if(file.size > 5 * 1024 * 1024){
+    toast("Large image (" + Math.round(file.size/1024/1024) + "MB). It will be compressed automatically.");
+  }
+  const reader = new FileReader();
+  reader.onerror = ()=> toast("Could not read the image file.");
+  reader.onload = function(e){
+    const img = new Image();
+    img.onerror = ()=> toast("Could not preview this image. It will still upload.");
+    img.onload = function(){
+      try{
+        const PREVIEW_SIZE = 240;
+        let w = img.width, h = img.height;
+        if(w > h){ if(w > PREVIEW_SIZE){ h = Math.round(h * (PREVIEW_SIZE / w)); w = PREVIEW_SIZE; } }
+        else { if(h > PREVIEW_SIZE){ w = Math.round(w * (PREVIEW_SIZE / h)); h = PREVIEW_SIZE; } }
+        const canvas = document.createElement("canvas");
+        canvas.width = w; canvas.height = h;
+        const ctx = canvas.getContext("2d");
+        ctx.drawImage(img, 0, 0, w, h);
+        img.src = "";
+        const dataUrl = canvas.toDataURL("image/jpeg", 0.7);
+        canvas.width = 0; canvas.height = 0;
+        const preview = document.getElementById("productImagePreview");
+        preview.src = dataUrl;
+        preview.style.display = "block";
+      }catch(err){ console.warn("Preview error:", err); }
+    };
+    img.src = e.target.result;
+  };
+  reader.readAsDataURL(file);
+}
+
+async function compressImageToBlob(file, maxWidth, maxHeight, quality){
+  if(!file) throw new Error("No file selected.");
+  if(file.size > 25 * 1024 * 1024) throw new Error("Image too large (max 25MB).");
+
+  let workingFile = file;
+  const name = (file.name || "").toLowerCase();
+  const type = (file.type || "").toLowerCase();
+  const looksHeic = name.endsWith(".heic") || name.endsWith(".heif") || type.includes("heic") || type.includes("heif");
+  let isHeic = looksHeic;
+
+  try{
+    const headerBuf = await file.slice(0, 12).arrayBuffer();
+    const header = new Uint8Array(headerBuf);
+    const hasFtyp = header[4] === 0x66 && header[5] === 0x74 && header[6] === 0x79 && header[7] === 0x70;
+    if(hasFtyp) isHeic = true;
+  }catch(headerErr){ console.warn("Could not read header:", headerErr); }
+
+  if(isHeic){
+    if(typeof heic2any === "undefined") throw new Error("HEIC library missing. Check your internet.");
+    try{
+      const converted = await heic2any({ blob: file, toType: "image/jpeg", quality: 0.9 });
+      const jpegBlob = Array.isArray(converted) ? converted[0] : converted;
+      workingFile = new File([jpegBlob], name.replace(/\.(heic|heif)$/i, ".jpg") || "image.jpg", { type: "image/jpeg" });
+    }catch(heicErr){ console.error(heicErr); throw new Error("Could not convert HEIC photo. Try a JPG."); }
+  }
+
+  let source = null;
+
+  if(typeof createImageBitmap === "function"){
+    try{
+      source = await Promise.race([
+        createImageBitmap(workingFile),
+        new Promise((_,rej)=> setTimeout(()=> rej(new Error("bitmap timeout")), 12000))
+      ]);
+    }catch(err){ console.warn("createImageBitmap failed:", err); source = null; }
+  }
+
+  if(!source){
+    try{ source = await decodeViaImageElement(workingFile); }
+    catch(err){ console.warn("Image element failed:", err); source = null; }
+  }
+
+  if(!source){
+    try{ source = await decodeViaDataUrl(workingFile); }
+    catch(err){ console.error("All decode strategies failed"); throw new Error("Could not decode this image. Try a different photo."); }
+  }
+
+  try{
+    const HARD_LIMIT = 1200;
+    let w = source.width, h = source.height;
+    if(w > HARD_LIMIT || h > HARD_LIMIT){
+      if(w >= h){ h = Math.round(h * (HARD_LIMIT / w)); w = HARD_LIMIT; }
+      else { w = Math.round(w * (HARD_LIMIT / h)); h = HARD_LIMIT; }
+    }
+    if(w > maxWidth){ h = Math.round(h * (maxWidth / w)); w = maxWidth; }
+    if(h > maxHeight){ w = Math.round(w * (maxHeight / h)); h = maxHeight; }
+
+    const canvas = document.createElement("canvas");
+    canvas.width = w; canvas.height = h;
+    const ctx = canvas.getContext("2d");
+    ctx.fillStyle = "#ffffff";
+    ctx.fillRect(0, 0, w, h);
+    ctx.drawImage(source, 0, 0, w, h);
+    if(source.close) source.close();
+    return await encodeCanvas(canvas, quality);
+  }catch(canvasErr){
+    console.error("Canvas step failed:", canvasErr);
+    throw new Error("Image processing failed: " + canvasErr.message);
+  }
+}
+
+function decodeViaImageElement(file){
+  return new Promise((resolve,reject)=>{
+    const url = URL.createObjectURL(file);
+    const img = new Image();
+    const timeout = setTimeout(()=>{ cleanup(); reject(new Error("Decode timeout")); }, 12000);
+    function cleanup(){ clearTimeout(timeout); URL.revokeObjectURL(url); }
+    img.onload = ()=>{ cleanup(); resolve(img); };
+    img.onerror = ()=>{ cleanup(); reject(new Error("img.onerror")); };
+    img.src = url;
+  });
+}
+
+function decodeViaDataUrl(file){
+  return new Promise((resolve,reject)=>{
+    const reader = new FileReader();
+    reader.onerror = ()=> reject(new Error("FileReader error"));
+    reader.onload = function(e){
+      const img = new Image();
+      const timeout = setTimeout(()=> reject(new Error("DataURL decode timeout")), 15000);
+      img.onload = ()=>{ clearTimeout(timeout); resolve(img); };
+      img.onerror = ()=>{ clearTimeout(timeout); reject(new Error("DataURL img.onerror")); };
+      img.src = e.target.result;
+    };
+    reader.readAsDataURL(file);
+  });
+}
+
+function encodeCanvas(canvas, quality){
+  return new Promise((resolve,reject)=>{
+    if(typeof canvas.toBlob === "function"){
+      canvas.toBlob(function(blob){
+        canvas.width = 0; canvas.height = 0;
+        if(blob) resolve(blob);
+        else encodeCanvasFallback(canvas, quality, resolve, reject);
+      }, "image/jpeg", quality);
+    }else{
+      encodeCanvasFallback(canvas, quality, resolve, reject);
+    }
+  });
+}
+
+function encodeCanvasFallback(canvas, quality, resolve, reject){
+  try{
+    const dataUrl = canvas.toDataURL("image/jpeg", quality);
+    canvas.width = 0; canvas.height = 0;
+    const base64 = dataUrl.split(",")[1];
+    const binary = atob(base64);
+    const len = binary.length;
+    const bytes = new Uint8Array(len);
+    for(let i=0;i<len;i++) bytes[i] = binary.charCodeAt(i);
+    resolve(new Blob([bytes], { type:"image/jpeg" }));
+  }catch(err){ reject(new Error("JPG encoding failed.")); }
+}
+
+async function uploadProductImage(blob){
+  let accessToken = null;
+  try{ const { data } = await db.auth.getSession(); accessToken = data?.session?.access_token || null; }
+  catch(e){ console.warn("getSession error:", e); }
+  if(!accessToken){
+    try{
+      const { data, error } = await db.auth.refreshSession();
+      accessToken = data?.session?.access_token || null;
+      if(error || !accessToken) throw new Error("Session expired. Please log in again.");
+    }catch(e){ throw new Error("Session expired. Please log in again."); }
+  }
+
+  const filePath = "products/" + Date.now() + "-" + Math.random().toString(36).slice(2) + ".jpg";
+  const uploadUrl = SUPABASE_URL + "/storage/v1/object/product-images/" + filePath;
+
+  let response;
+  try{
+    response = await fetch(uploadUrl, {
+      method: "POST",
+      headers: { "Authorization": "Bearer " + accessToken, "Content-Type": "image/jpeg", "x-upsert": "false" },
+      body: blob
+    });
+  }catch(networkErr){
+    console.error("Direct upload fetch failed:", networkErr);
+    const { error: sdkErr } = await db.storage.from("product-images").upload(filePath, blob, { contentType:"image/jpeg", upsert:false });
+    if(sdkErr) throw new Error("Upload network error: " + (networkErr?.message || "unknown"));
+    return SUPABASE_URL + "/storage/v1/object/public/product-images/" + filePath;
+  }
+
+  if(!response.ok){
+    const errText = await response.text().catch(()=> "");
+    if(response.status === 401 || response.status === 403) throw new Error("Session expired. Please log in again.");
+    throw new Error("Upload failed (" + response.status + "): " + (errText.substring(0,150) || response.statusText));
+  }
+
+  return SUPABASE_URL + "/storage/v1/object/public/product-images/" + filePath;
+}
+
+async function saveProduct(){
+  let hasSession = false;
+  try{ const { data } = await db.auth.getSession(); hasSession = !!data?.session; }
+  catch(e){ console.warn("getSession error:", e); }
+
+  if(!hasSession){
+    try{
+      const { data, error } = await db.auth.refreshSession();
+      if(error || !data?.session){ toast("Session expired. Please log in again."); openAdminLogin(); return; }
+    }catch(e){ toast("Session expired. Please log in again."); openAdminLogin(); return; }
+  }
+
+  const id = document.getElementById("editProductId").value;
+  const name = document.getElementById("productNameInput").value.trim();
+  const brand = document.getElementById("productBrandInput").value.trim();
+  const sku = document.getElementById("productSkuInput").value.trim();
+  const category_id = document.getElementById("productCategoryInput").value || null;
+  const price = Number(document.getElementById("productPriceInput").value || 0);
+  const original_price = Number(document.getElementById("productOriginalPriceInput").value || price);
+  let discount = 0;
+  if(original_price > 0 && price > 0 && original_price > price) discount = Math.round(((original_price - price) / original_price) * 100);
+  const stock = Number(document.getElementById("productStockInput").value || 0);
+  const description = document.getElementById("productDescriptionInput").value.trim();
+  const featured = document.getElementById("productFeaturedInput").checked;
+  const active = document.getElementById("productActiveInput").checked;
+
+  if(!name){ toast("Product name is required."); return; }
+  if(price <= 0){ toast("Enter a valid product price."); return; }
+
+  let image_url = window.__currentImageUrl || null;
+  const file = document.getElementById("productImageInput").files[0];
+
+  if(file){
+    toast("Processing image...");
+    let blob;
+    try{ blob = await compressImageToBlob(file, 700, 700, 0.65); }
+    catch(compressErr){ console.error(compressErr); toast(compressErr.message || "Could not process image."); return; }
+    if(blob.size > 2 * 1024 * 1024){ toast("Image too large after compression. Try a smaller one."); return; }
+    toast("Uploading image...");
+    try{ image_url = await uploadProductImage(blob); }
+    catch(uploadErr){
+      console.error(uploadErr);
+      const msg = uploadErr?.message || "unknown";
+      if(msg.toLowerCase().includes("session") || msg.toLowerCase().includes("log in")){
+        toast("Session expired. Please log in again."); openAdminLogin(); return;
+      }
+      toast("Image upload failed: " + msg.substring(0,150)); return;
+    }
+  }
+
+  const productData = { name, brand, sku, category_id, description, price, original_price, discount, stock, featured, active, image_url };
+
+  try{
+    let result;
+    if(id) result = await db.from("products").update(productData).eq("id", id);
+    else result = await db.from("products").insert(productData);
+
+    if(result.error){
+      console.error("Save error:", result.error);
+      const msg = result.error.message || "unknown error";
+      if(msg.toLowerCase().includes("jwt")){ toast("Session expired. Please log in again."); openAdminLogin(); return; }
+      toast("Save failed: " + msg.substring(0,80));
+      return;
+    }
+
+    toast(id ? "Product updated." : "Product added.");
+    window.__currentImageUrl = null;
+    closeModal("productEditorModal");
+    await loadProducts();
+    await loadAdminProducts();
+    updateStats();
+  }catch(dbError){
+    console.error("Database save error:", dbError);
+    toast("Save failed: " + (dbError?.message || "unknown").substring(0,100));
+  }
+}
+
+async function deleteProduct(id){
+  if(!confirm("Delete this product?")) return;
+  const { data: product } = await db.from("products").select("image_url").eq("id", id).single();
+  if(product && product.image_url && String(product.image_url).includes("/product-images/")){
+    try{
+      const marker = "/product-images/";
+      const path = String(product.image_url).split(marker)[1];
+      if(path) await db.storage.from("product-images").remove([path]);
+    }catch(error){ console.warn("Could not delete old image:", error); }
+  }
+  const { error } = await db.from("products").delete().eq("id", id);
+  if(error){ toast(error.message); return; }
+  toast("Product deleted.");
+  await loadProducts();
+  await loadAdminProducts();
+  updateStats();
+}
+
+async function loadAdminCategories(){
+  const tbody = document.getElementById("adminCategoriesTable");
+  const {data,error} = await db.from("categories").select("*").order("name");
+  if(error){ tbody.innerHTML = `<tr><td colspan="3">${escapeHtml(error.message)}</td></tr>`; return; }
+  tbody.innerHTML = "";
+  if(!data || !data.length){ tbody.innerHTML = `<tr><td colspan="3">No categories yet.</td></tr>`; return; }
+  data.forEach(category=>{
+    const row = document.createElement("tr");
+    row.innerHTML = `
+      <td><strong><i class="fa-solid ${getCategoryIcon(category.name)}"></i> ${escapeHtml(category.name)}</strong></td>
+      <td>${escapeHtml(category.description || "")}</td>
+      <td>
+        <button class="action-btn edit-btn" onclick="editCategory('${escapeAttr(category.id)}')">Edit</button>
+        <button class="action-btn delete-btn" onclick="deleteCategory('${escapeAttr(category.id)}')">Delete</button>
+      </td>
+    `;
+    tbody.appendChild(row);
+  });
+}
+
+function openCategoryEditor(category=null){
+  document.getElementById("editCategoryId").value = category?.id || "";
+  document.getElementById("categoryEditorTitle").textContent = category ? "Edit Category" : "Add Category";
+  document.getElementById("categoryNameInput").value = category?.name || "";
+  document.getElementById("categoryDescriptionInput").value = category?.description || "";
+  openModal("categoryEditorModal");
+}
+
+async function editCategory(id){
+  const {data,error} = await db.from("categories").select("*").eq("id",id).single();
+  if(error){ toast(error.message); return; }
+  openCategoryEditor(data);
+}
+
+async function saveCategory(){
+  const id = document.getElementById("editCategoryId").value;
+  const name = document.getElementById("categoryNameInput").value.trim();
+  const description = document.getElementById("categoryDescriptionInput").value.trim();
+  if(!name){ toast("Category name is required."); return; }
+  let result;
+  if(id) result = await db.from("categories").update({name, description}).eq("id", id);
+  else result = await db.from("categories").insert({name, description});
+  if(result.error){ toast(result.error.message); return; }
+  toast(id ? "Category updated." : "Category added.");
+  closeModal("categoryEditorModal");
+  await loadCategories();
+  await loadAdminCategories();
+}
+
+async function deleteCategory(id){
+  if(!confirm("Delete this category?")) return;
+  const {error} = await db.from("categories").delete().eq("id", id);
+  if(error){ toast(error.message); return; }
+  toast("Category deleted.");
+  await loadCategories();
+  await loadAdminCategories();
+}
+
+async function loadAdminOrders(){
+  const tbody = document.getElementById("adminOrdersTable");
+  const {data,error} = await db.from("orders").select("*").order("created_at",{ascending:false});
+  if(error){ tbody.innerHTML = `<tr><td colspan="6">${escapeHtml(error.message)}</td></tr>`; return; }
+  tbody.innerHTML = "";
+  if(!data || !data.length){ tbody.innerHTML = `<tr><td colspan="6">No orders yet.</td></tr>`; return; }
+  data.forEach(order=>{
+    const row = document.createElement("tr");
+    row.innerHTML = `
+      <td>${escapeHtml(order.customer_name || "Customer")}</td>
+      <td>${escapeHtml(order.customer_phone || "")}</td>
+      <td>${money(order.total_amount)}</td>
+      <td>${escapeHtml(order.status || "pending")}</td>
+      <td>${formatDate(order.created_at)}</td>
+      <td><select class="form-select" onchange="updateOrderStatus('${escapeAttr(order.id)}',this.value)">${orderStatusOptions(order.status)}</select></td>
+    `;
+    tbody.appendChild(row);
+  });
+}
+
+function orderStatusOptions(current){
+  const statuses = ["pending","confirmed","processing","shipped","delivered","cancelled"];
+  return statuses.map(s => `<option value="${s}" ${s===current?"selected":""}>${capitalize(s)}</option>`).join("");
+}
+
+async function updateOrderStatus(id,status){
+  const {error} = await db.from("orders").update({ status, updated_at: new Date().toISOString() }).eq("id", id);
+  if(error){ toast(error.message); return; }
+  toast("Order status updated.");
+}
+
+async function loadAdminReviews(){
+  const tbody = document.getElementById("adminReviewsTable");
+  const {data,error} = await db.from("reviews").select("*").order("created_at",{ascending:false});
+  if(error){ tbody.innerHTML = `<tr><td colspan="5">${escapeHtml(error.message)}</td></tr>`; return; }
+  tbody.innerHTML = "";
+  if(!data || !data.length){ tbody.innerHTML = `<tr><td colspan="5">No reviews yet.</td></tr>`; return; }
+  data.forEach(review=>{
+    const product = products.find(p => String(p.id) === String(review.product_id));
+    const row = document.createElement("tr");
+    let stars = "";
+    for(let i=1;i<=5;i++) stars += i <= Number(review.rating) ? "★" : "☆";
+    row.innerHTML = `
+      <td style="color:#ff9d00">${stars}</td>
+      <td>${escapeHtml(product?.name || review.product_id)}</td>
+      <td>${escapeHtml(review.comment || "")}</td>
+      <td>${formatDate(review.created_at)}</td>
+      <td><button class="action-btn delete-btn" onclick="deleteReview('${escapeAttr(review.id)}')">Delete</button></td>
+    `;
+    tbody.appendChild(row);
+  });
+}
+
+async function deleteReview(id){
+  if(!confirm("Delete this review?")) return;
+  const {error} = await db.from("reviews").delete().eq("id", id);
+  if(error){ toast(error.message); return; }
+  toast("Review deleted.");
+  await loadAdminReviews();
+  if(currentProduct) await loadReviews(currentProduct.id);
+}
+
+function defaultSocialLinks(){ return { x:"", tiktok:"", whatsapp:"", youtube:"", facebook:"" }; }
+
+function loadSocialLinks(){
+  const saved = JSON.parse(localStorage.getItem("wayase_social_links") || "null") || defaultSocialLinks();
+  document.getElementById("adminSocialX").value = saved.x || "";
+  document.getElementById("adminSocialTikTok").value = saved.tiktok || "";
+  document.getElementById("adminSocialWhatsApp").value = saved.whatsapp || "";
+  document.getElementById("adminSocialYouTube").value = saved.youtube || "";
+  document.getElementById("adminSocialFacebook").value = saved.facebook || "";
+  applySocialLinks();
+}
+
+function saveSocialLinks(){
+  const links = {
+    x: document.getElementById("adminSocialX").value.trim(),
+    tiktok: document.getElementById("adminSocialTikTok").value.trim(),
+    whatsapp: document.getElementById("adminSocialWhatsApp").value.trim(),
+    youtube: document.getElementById("adminSocialYouTube").value.trim(),
+    facebook: document.getElementById("adminSocialFacebook").value.trim()
+  };
+  localStorage.setItem("wayase_social_links", JSON.stringify(links));
+  applySocialLinks();
+  toast("Social media links saved.");
+}
+
+function applySocialLinks(){
+  const links = JSON.parse(localStorage.getItem("wayase_social_links") || "null") || defaultSocialLinks();
+  const mapping = { socialX:links.x, socialTikTok:links.tiktok, socialWhatsApp:links.whatsapp, socialYouTube:links.youtube, socialFacebook:links.facebook };
+  Object.entries(mapping).forEach(([id,url])=>{
+    const el = document.getElementById(id);
+    if(!el) return;
+    if(url){ el.dataset.url = url; el.style.opacity = "1"; }
+    else { el.dataset.url = ""; el.style.opacity = ".65"; }
+  });
+}
+
+function socialClick(platform){
+  const saved = JSON.parse(localStorage.getItem("wayase_social_links") || "null") || defaultSocialLinks();
+  const url = saved[platform];
+  if(url){ window.open(url, "_blank"); return; }
+  toast("The " + platform + " link will be added from the Admin Dashboard.");
+}
+
+function showRandomPromotion(){
+  if(!products.length) return;
+  const product = products[Math.floor(Math.random() * products.length)];
+  if(!product) return;
+  promoProduct = product;
+  document.getElementById("promoImage").src = productImage(product);
+  document.getElementById("promoName").textContent = product.name;
+  document.getElementById("promoText").textContent = money(product.price) + " — Tap below to view this product.";
+  document.getElementById("notificationBadge").textContent = "1";
+  if(navigator.vibrate) navigator.vibrate([100,50,100]);
+  openModal("promoModal");
+}
+
+function openPromoProduct(){
+  if(!promoProduct) return;
+  closeModal("promoModal");
+  openProduct(promoProduct.id);
+}
+
+function openPromotions(){ showRandomPromotion(); }
+
+function openNotifications(){
+  document.getElementById("notificationBadge").textContent = "0";
+  openModal("notificationModal");
+}
+
+function openSupport(){
+  const text = "Hello Wayase Online Shop Support, I need help with an order.";
+  window.open("https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(text), "_blank");
+}
+
+function installApp(){ window.open(PLAYSTORE_URL, "_blank"); }
+
+let slideIndex = 0;
+function renderSlider(){
+  document.getElementById("slides").style.transform = `translateX(-${slideIndex * 25}%)`;
+  document.querySelectorAll(".dot").forEach((dot,index)=> dot.classList.toggle("active", index === slideIndex));
+}
+function changeSlide(direction){
+  slideIndex += direction;
+  if(slideIndex < 0) slideIndex = 3;
+  if(slideIndex > 3) slideIndex = 0;
+  renderSlider();
+}
+function goSlide(index){ slideIndex = index; renderSlider(); }
+setInterval(()=>changeSlide(1), 5000);
+
+function scrollToProducts(){ document.getElementById("productsSection").scrollIntoView({behavior:"smooth"}); }
+
+async function updateStats(){
+  if(!currentUser) return;
+  try{
+    const productsResult = await db.from("products").select("id,active",{count:"exact"});
+    const reviewsResult = await db.from("reviews").select("id",{count:"exact",head:true});
+    const ordersResult = await db.from("orders").select("id",{count:"exact",head:true});
+    const productData = productsResult.data || [];
+    document.getElementById("statProducts").textContent = productsResult.count ?? productData.length;
+    document.getElementById("statActive").textContent = productData.filter(p=>p.active).length;
+    document.getElementById("statReviews").textContent = reviewsResult.count ?? 0;
+    document.getElementById("statOrders").textContent = ordersResult.count ?? 0;
+  }catch(error){ console.error("Stats:", error); }
+}
+
+async function adminLogout(){
+  await db.auth.signOut();
+  currentUser = null;
+  closeModal("adminDashboardModal");
+  toast("Admin logged out.");
+}
+
+db.auth.onAuthStateChange(async(event,session)=>{
+  currentUser = session?.user || null;
+  if(currentUser) updateAuthUI();
+});
+
+async function initializeWayase(){
+  updateCartBadge();
+  applySocialLinks();
+  await loadCategories();
+  await loadProducts();
+  try{
+    const {data} = await db.auth.getSession();
+    currentUser = data?.session?.user || null;
+    if(currentUser) updateAuthUI();
+  }catch(error){ console.error("Session:", error); }
+
+  // Popup every 90 seconds (1.5 min)
+  setInterval(showRandomPromotion, 90000);
+
+  const hash = location.hash;
+  if(hash.startsWith("#product=")){
+    const id = decodeURIComponent(hash.substring(9));
+    setTimeout(()=>{ if(findProduct(id)) openProduct(id); }, 1200);
+  }
+}
+initializeWayase();
+
+document.querySelectorAll(".overlay").forEach(overlay=>{
+  overlay.addEventListener("click", function(event){
+    if(event.target === overlay) overlay.classList.remove("show");
+  });
+});
+</script>
+
+</body>
+</html>
